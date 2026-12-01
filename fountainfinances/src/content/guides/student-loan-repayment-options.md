@@ -6,7 +6,7 @@ keywords: ["student loan repayment", "student loan options", "how student loans 
 hub: loans
 topics: ["student-loans"]
 published: 2026-09-22
-updated: 2026-11-15
+updated: 2026-12-01
 author: editorial-team
 quickAnswer: "Federal student loans can be repaid on a fixed standard plan or an income-driven plan that ties payments to your income, and some borrowers qualify for forgiveness programs such as Public Service Loan Forgiveness. Federal repayment rules changed under 2025 legislation, so confirm which plans apply to your loans at StudentAid.gov. Private loans follow the terms in your loan agreement."
 takeaways:
@@ -29,6 +29,9 @@ sources:
   - title: "Repayment plans"
     publisher: "Federal Student Aid, U.S. Department of Education"
     url: "https://studentaid.gov/manage-loans/repayment/plans"
+  - title: "U.S. Department of Education announces next steps for borrowers enrolled in the unlawful SAVE plan"
+    publisher: "U.S. Department of Education"
+    url: "https://www.ed.gov/about/news/press-release/us-department-of-education-announces-next-steps-borrowers-enrolled-unlawful-save-plan"
   - title: "Loan Simulator"
     publisher: "Federal Student Aid, U.S. Department of Education"
     url: "https://studentaid.gov/loan-simulator/"
@@ -86,6 +89,7 @@ The 2025 legislation created a new income-based plan, the **Repayment Assistance
 
 - **July 1, 2026:** RAP opened to Direct Loan borrowers (Parent PLUS loans are excluded).
 - **Loans first disbursed on or after July 1, 2026:** the only repayment choices are RAP and a tiered standard plan.
+- **SAVE plan borrowers:** a federal appeals court ended the SAVE plan in March 2026, and the Department is moving everyone enrolled in it to a plan that remains available, such as RAP, IBR or a standard plan. Borrowers who don't pick a plan by the deadline in their servicer's notice are placed on a standard or tiered standard plan, which can mean a much higher payment. If you were on SAVE, compare your options in the Loan Simulator before that deadline.
 - **Loans made before July 1, 2026:** borrowers in a plan that is being phased out have until July 1, 2028 to move to RAP, the tiered standard plan or Income-Based Repayment (IBR). Because details depend on your loan dates and current plan, use the official plan pages at [StudentAid.gov](https://studentaid.gov/manage-loans/repayment/plans).
 
 **Trade-off:** lower payments often mean more interest over time, and in some cases forgiven amounts may have tax consequences. Recertify your income on time each year.

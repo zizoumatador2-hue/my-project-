@@ -1,14 +1,16 @@
 # Weekly quality review log
 
-Scope: every guide in `src/content/guides/`, every comparison page (`src/content/comparisons/`, served at `/best/<slug>/`) and every calculator page (`src/pages/calculators/`, excluding the index). Legal, about, contact, search, admin, tag, archive, hub and topic pages are excluded. 60 pages in total, sorted by slug (ties broken by type) and split into 5 cohorts of 12:
+Scope: every guide in `src/content/guides/`, every comparison page (`src/content/comparisons/`, served at `/best/<slug>/`) and every calculator page (`src/pages/calculators/`, excluding the index). Legal, about, contact, search, admin, tag, archive, hub and topic pages are excluded. 61 pages in total since `personal-loan-requirements` was added (2026-11), sorted by slug (ties broken by type) and split into 5 cohorts (13, then 12 each):
 
 | Cohort | Positions | First slug to last slug |
 |---|---|---|
-| 0 | 1-12 | 50-30-20-rule to credit-card-rewards-explained |
-| 1 | 13-24 | credit-cards-for-beginners to high-yield-savings-accounts |
-| 2 | 25-36 | home-affordability (calculator) to how-to-build-credit |
-| 3 | 37-48 | how-to-freeze-your-credit to personal-loan-vs-credit-card |
-| 4 | 49-60 | personal-loans (comparison) to what-is-debt-consolidation |
+| 0 | 1-13 | 50-30-20-rule to credit-cards-for-beginners (comparison) |
+| 1 | 14-25 | credit-utilization-ratio to home-affordability (calculator) |
+| 2 | 26-37 | home-equity (calculator) to how-to-freeze-your-credit |
+| 3 | 38-49 | how-to-improve-credit-score to personal-loan-vs-credit-card |
+| 4 | 50-61 | personal-loans (comparison) to what-is-debt-consolidation |
+
+The 60-page split used before 2026-12-01 is kept in the entries below for reference.
 
 This week's cohort = ISO week number mod 5.
 
@@ -226,4 +228,44 @@ Deferred. The one new intent found (the car loan interest deduction) fits inside
 - `npm run build`: ok
 - `npm run qa`: passed (123 pages, 193 unique external links)
 - `npm test`: 30/30 passed (one new affordability test)
+- `CHROMIUM_PATH=/opt/pw-browsers/chromium npx playwright test`: 17 passed, 1 skipped (by design)
+
+---
+
+## 2026-12-01 (ISO week 2026-W49, cohort 4)
+
+Step 0: Checked out `ccr-4c37af84-sa32vb` from origin (the sandbox started on a detached HEAD from another branch). The 2026-11-17 cohort 2 review is in `origin/ccr-4c37af84-sa32vb` (commit 67424e2), so nothing needed reapplying. No review ran in week 48. `ci.yml`, `fountainfinances.yml` and `live-check.yml` already use `ubuntu-24.04`.
+
+Cohort: 61 pages (42 guides, 6 comparisons, 13 calculators), re-split because a guide was added; see the table at the top. 49 mod 5 = 4, positions 50-61. This cohort was last reviewed on 2026-11-15, so this pass concentrated on what changed since: the 2027 IRS figures released in November and 2026 changes to federal student loan plans. Calculator edge cases were re-run.
+
+### Pages reviewed (12)
+
+| # | Page | Result |
+|---|---|---|
+| 50 | /best/personal-loans/ | Reviewed; no change needed. Offer A/B example ($332.10 vs $339.61, about $270 difference, APR about 13.55%) still correct. |
+| 51 | /guides/roth-ira-vs-traditional-ira/ | Updated for 2027: the IRS released 2027 figures on November 12, 2026 (IR-2026-136, Notice 2026-66), confirmed by web search. The IRA limit stays $7,500 with a $1,100 catch-up; Roth phase-outs rise to $158,000 to $173,000 (single/HoH) and $250,000 to $260,000 (joint); traditional deduction phase-outs rise to $83,000 to $93,000 and $133,000 to $153,000. The income tables now show 2026 and 2027 side by side. Added two rows that were missing: married filing separately for the Roth ($0 to $10,000) and "contributor not covered, spouse covered" for the deduction ($242,000 to $252,000 in 2026; $250,000 to $260,000 in 2027). Added a worked reduced-contribution example ($164,000 MAGI, 40% through the range, $7,500 x 0.60 = $4,500) and Notice 2026-66 and Publication 590-A as sources. The $708,456 example still holds. Updated date changed. |
+| 52 | /guides/sinking-funds/ | Reviewed; no change needed. |
+| 53 | /calculators/student-loan/ | Reviewed; no change needed. Ran the amortization function on the default ($355.27, $10,631.87, $100 extra saves 33 months and $3,106.70), a 0% rate, an extra payment larger than the balance (1 month), a $1 balance and a fractional term. All results are sensible. |
+| 54 | /guides/student-loan-repayment-options/ | Updated for the current year: the page didn't mention that the SAVE plan ended. Added that a federal appeals court ended SAVE in March 2026, that the Department is moving SAVE borrowers to plans that remain available, and that borrowers who don't choose by their servicer's deadline are placed on a standard or tiered standard plan. Confirmed by web search, cited to the Department of Education press release. Updated date changed. |
+| 55 | /guides/term-vs-whole-life-insurance/ | Reviewed; no change needed. |
+| 56 | /guides/types-of-insurance/ | Reviewed; no change needed. |
+| 57 | /guides/what-is-a-balance-transfer/ | Reviewed; no change needed. |
+| 58 | /guides/what-is-a-high-yield-savings-account/ | Reviewed; no change needed. No hard-coded national average rate to go stale (the page links to the FDIC benchmark). |
+| 59 | /guides/what-is-apr/ | Reviewed; no change needed (corrected on 2026-11-15). |
+| 60 | /guides/what-is-apy/ | Reviewed; no change needed (corrected on 2026-11-15). |
+| 61 | /guides/what-is-debt-consolidation/ | Reviewed; no change needed. |
+
+### New content
+Deferred. The one new search intent found ("roth ira income limits 2027") belongs in the existing Roth vs. traditional guide, which now covers it. A separate 2027 limits page would duplicate it.
+
+### Sources and links
+- Added: IRS Notice 2026-66 (PDF), IRS Publication 590-A, Department of Education SAVE press release. All three URLs came from web search results or the IRS's standard publication URL pattern. None could be fetched directly: the sandbox can't resolve irs.gov, studentaid.gov, consumerfinance.gov, fdic.gov or fountainfinances.com. The deploy workflow's external link check covers them.
+- The SAVE deadline differs between news reports (a 90-day window from July 1, 2026 vs. "end of September"), so the page tells readers to use the date in their servicer's notice and doesn't give a date.
+
+### Tests run (in fountainfinances/)
+- `npm ci`: ok
+- `npm run check`: 0 errors, 0 warnings (first run caught a seoTitle over 62 characters; shortened)
+- `npm run build`: ok
+- `npm run qa`: passed (124 pages, 201 unique external links)
+- `npm test`: 30/30 passed
 - `CHROMIUM_PATH=/opt/pw-browsers/chromium npx playwright test`: 17 passed, 1 skipped (by design)

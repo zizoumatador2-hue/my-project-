@@ -1,25 +1,25 @@
 ---
 title: "Roth IRA vs. Traditional IRA: Which Is Better for You?"
-seoTitle: "Roth IRA vs Traditional IRA: 2026 Limits, Taxes & Rules"
-description: "Roth IRA vs. traditional IRA compared: how each is taxed, 2026 contribution and income limits, withdrawal rules and how to decide which one fits you."
-keywords: ["roth ira vs traditional ira", "roth ira income limits 2026", "ira contribution limit 2026", "traditional ira tax deduction", "should i open a roth ira"]
+seoTitle: "Roth IRA vs Traditional IRA: 2026 and 2027 Limits and Rules"
+description: "Roth IRA vs. traditional IRA compared: how each is taxed, 2026 and 2027 contribution and income limits, withdrawal rules and how to decide which one fits you."
+keywords: ["roth ira vs traditional ira", "roth ira income limits 2026", "ira contribution limit 2026", "roth ira income limits 2027", "traditional ira tax deduction", "should i open a roth ira"]
 hub: personal-finance
 topics: ["financial-planning", "saving-money", "money-management"]
 published: 2026-10-08
-updated: 2026-10-08
+updated: 2026-12-01
 author: editorial-team
-quickAnswer: "The difference is when you pay tax. Traditional IRA contributions may be tax-deductible now, and withdrawals in retirement are taxed as income. Roth IRA contributions are made with after-tax money, and qualified withdrawals in retirement are tax-free. If you expect to be in a higher tax bracket later, a Roth usually wins; if your tax rate is higher now, a traditional IRA's deduction may be worth more. For 2026 you can contribute up to $7,500 in total across your IRAs ($8,600 if you're 50 or older)."
+quickAnswer: "The difference is when you pay tax. Traditional IRA contributions may be tax-deductible now, and withdrawals in retirement are taxed as income. Roth IRA contributions are made with after-tax money, and qualified withdrawals in retirement are tax-free. If you expect to be in a higher tax bracket later, a Roth usually wins; if your tax rate is higher now, a traditional IRA's deduction may be worth more. For both 2026 and 2027 you can contribute up to $7,500 in total across your IRAs ($8,600 if you're 50 or older)."
 takeaways:
   - "Traditional IRA: possible tax deduction now, taxable withdrawals later."
   - "Roth IRA: no deduction now, tax-free qualified withdrawals later."
-  - "2026 IRA limit: $7,500, plus a $1,100 catch-up at 50+, shared across all your IRAs."
+  - "2026 and 2027 IRA limit: $7,500, plus a $1,100 catch-up at 50+, shared across all your IRAs. The 2027 Roth income ranges are higher."
   - "Roth eligibility phases out at higher incomes; traditional deductibility can phase out if you have a workplace plan."
   - "Roth contributions (not earnings) can be withdrawn anytime without tax or penalty."
 faqs:
   - q: "Can I have both a Roth IRA and a traditional IRA?"
-    a: "Yes. You can contribute to both in the same year, but the annual limit is shared. For 2026, your combined contributions to all traditional and Roth IRAs can't exceed $7,500, or $8,600 if you're age 50 or older, and can't exceed your taxable compensation for the year."
-  - q: "What are the Roth IRA income limits for 2026?"
-    a: "For 2026, the ability to contribute to a Roth IRA phases out between $153,000 and $168,000 of modified adjusted gross income for single filers and heads of household, and between $242,000 and $252,000 for married couples filing jointly. Check IRS.gov for the current figures and other filing statuses."
+    a: "Yes. You can contribute to both in the same year, but the annual limit is shared. For 2026 and 2027, your combined contributions to all traditional and Roth IRAs can't exceed $7,500, or $8,600 if you're age 50 or older, and can't exceed your taxable compensation for the year."
+  - q: "What are the Roth IRA income limits for 2026 and 2027?"
+    a: "For 2026, the ability to contribute to a Roth IRA phases out between $153,000 and $168,000 of modified adjusted gross income for single filers and heads of household, and between $242,000 and $252,000 for married couples filing jointly. For 2027, the ranges rise to $158,000 to $173,000 and $250,000 to $260,000. For married people filing separately who lived with their spouse, the range stays $0 to $10,000."
   - q: "When can I withdraw from a Roth IRA without penalty?"
     a: "Your contributions can come out at any time, tax- and penalty-free. Earnings are tax-free and penalty-free in a qualified distribution, which generally requires that you're at least 59½ and that it's been at least five years since your first Roth IRA contribution. Exceptions exist, such as disability or up to $10,000 for a first home."
   - q: "Do traditional IRAs have required minimum distributions?"
@@ -33,9 +33,15 @@ sources:
   - title: "Traditional and Roth IRAs"
     publisher: "Internal Revenue Service"
     url: "https://www.irs.gov/retirement-plans/traditional-and-roth-iras"
+  - title: "Publication 590-A: Contributions to Individual Retirement Arrangements"
+    publisher: "Internal Revenue Service"
+    url: "https://www.irs.gov/publications/p590a"
   - title: "Publication 590-B: Distributions from Individual Retirement Arrangements"
     publisher: "Internal Revenue Service"
     url: "https://www.irs.gov/publications/p590b"
+  - title: "Notice 2026-66: 2027 limitations adjusted as provided in section 415(d), etc."
+    publisher: "Internal Revenue Service"
+    url: "https://www.irs.gov/pub/irs-drop/n-26-66.pdf"
 related: ["financial-planning-for-beginners", "how-compound-interest-works", "emergency-fund-guide", "how-to-save-money-every-month"]
 calculators: ["investment", "compound-interest"]
 comparisons: []
@@ -43,7 +49,7 @@ comparisons: []
 
 An individual retirement account (IRA) is one of the simplest ways to save for retirement with a tax break, whether or not you have a 401(k) at work. The big decision is **which kind**: a **traditional IRA** gives you a possible tax break today, while a **Roth IRA** gives you tax-free money later. This guide is part of our [personal finance hub](/personal-finance/) and fits into the bigger picture in [financial planning for beginners](/guides/financial-planning-for-beginners/).
 
-*Figures below are for tax year 2026. Tax rules change, so confirm current numbers on IRS.gov or with a tax professional.*
+*Figures below are for tax years 2026 and 2027. The 2027 numbers come from IRS Notice 2026-66, released in November 2026. Tax rules change, so confirm current numbers on IRS.gov or with a tax professional.*
 
 ## The core difference: pay tax now or later
 
@@ -56,31 +62,35 @@ An individual retirement account (IRA) is one of the simplest ways to save for r
 | **Required minimum distributions** | Yes, starting at 73 (75 if born 1960 or later) | None for the original owner |
 | **Income limit to contribute** | None | Yes (phases out at higher incomes) |
 
-## 2026 contribution limits
+## 2026 and 2027 contribution limits
 
-For 2026, you can contribute up to **$7,500** in total across all of your traditional and Roth IRAs. If you're **50 or older**, you can add a **$1,100 catch-up contribution**, for **$8,600** in total. You also can't contribute more than your taxable compensation for the year.
+The IRA limit did not change for 2027. For both 2026 and 2027, you can contribute up to **$7,500** in total across all of your traditional and Roth IRAs. If you're **50 or older**, you can add a **$1,100 catch-up contribution**, for **$8,600** in total. You also can't contribute more than your taxable compensation for the year.
 
 A spouse without earned income can still contribute to a **spousal IRA** if you file jointly and the working spouse has enough compensation to cover both contributions.
 
-## Roth IRA income limits for 2026
+## Roth IRA income limits for 2026 and 2027
 
-The amount you can put in a Roth IRA shrinks, then disappears, as your **modified adjusted gross income (MAGI)** rises:
+The amount you can put in a Roth IRA shrinks, then disappears, as your **modified adjusted gross income (MAGI)** rises. Below the first number you can contribute the full amount; at or above the second you can't contribute directly:
 
-| Filing status | Full contribution if MAGI is under | No contribution allowed at or above |
+| Filing status | 2026 phase-out range | 2027 phase-out range |
 |---|---|---|
-| Single or head of household | $153,000 | $168,000 |
-| Married filing jointly | $242,000 | $252,000 |
+| Single or head of household | $153,000 to $168,000 | $158,000 to $173,000 |
+| Married filing jointly | $242,000 to $252,000 | $250,000 to $260,000 |
+| Married filing separately (lived with spouse) | $0 to $10,000 | $0 to $10,000 |
+
+**Example of a reduced contribution:** a single filer under 50 with 2027 MAGI of $164,000 is $6,000 into the $15,000-wide range, or 40% of the way through. The limit drops by 40%: $7,500 x 0.60 = $4,500. (IRS Publication 590-A has the full worksheet, including its rounding rules.)
 
 If your income falls inside the range, you can make a reduced contribution. Higher earners sometimes use a "backdoor" Roth conversion strategy, which has tax rules worth reviewing with a professional.
 
 ## When a traditional IRA contribution is deductible
 
-Anyone with earned income can contribute to a traditional IRA, but the **deduction** can phase out if you or your spouse are covered by a retirement plan at work. For 2026, if you're covered by a workplace plan:
+Anyone with earned income can contribute to a traditional IRA, but the **deduction** can phase out if you or your spouse are covered by a retirement plan at work. The phase-out ranges are:
 
-| Filing status | Full deduction if MAGI is under | No deduction at or above |
+| Situation | 2026 phase-out range | 2027 phase-out range |
 |---|---|---|
-| Single or head of household | $81,000 | $91,000 |
-| Married filing jointly (contributor covered) | $129,000 | $149,000 |
+| Single or head of household, covered by a workplace plan | $81,000 to $91,000 | $83,000 to $93,000 |
+| Married filing jointly, contributor covered | $129,000 to $149,000 | $133,000 to $153,000 |
+| Married filing jointly, contributor not covered but spouse covered | $242,000 to $252,000 | $250,000 to $260,000 |
 
 If neither you nor your spouse has a workplace plan, your traditional IRA contribution is fully deductible regardless of income.
 
@@ -125,7 +135,7 @@ Many people contribute to both to diversify their future tax exposure. You can a
 2. **Pick the account type**: Roth, traditional or one of each.
 3. **Fund it** by transfer from your bank, ideally with an automatic monthly contribution.
 4. **Invest the money.** Cash sitting in an IRA doesn't grow much. A low-cost target-date fund or broad index fund is a common starting point for beginners.
-5. **Track the deadline.** Contributions for 2026 are allowed until the 2027 tax filing deadline, normally April 15.
+5. **Track the deadline.** Contributions for 2026 are allowed until the 2027 tax filing deadline, normally April 15. Contributions for 2027 can be made from January 1, 2027 until the 2028 filing deadline.
 
 ## Before you invest: the order of operations
 
