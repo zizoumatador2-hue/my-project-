@@ -2,7 +2,7 @@
 title: "Are Stock Buybacks Good for Investors?"
 description: "Are stock buybacks good for investors? How share repurchases lift EPS, when they destroy value, how they compare with dividends, and what rules and taxes apply."
 publishDate: 2026-11-27
-modifiedDate: 2026-11-29
+modifiedDate: 2026-12-01
 category: stock-market-triggers
 series: investor-guide
 primaryKeyword: "are stock buybacks good"
@@ -128,6 +128,7 @@ This article is educational and is not personalized investment advice.
 
 ## Related reading
 
+- [What is a stock split and does it matter?](/articles/what-is-a-stock-split/)
 - [Ex-dividend date explained (with examples)](/articles/ex-dividend-date-explained/)
 - [GAAP vs. adjusted earnings: what investors should know](/articles/gaap-vs-adjusted-earnings/)
 - [How to read an earnings report in 10 minutes](/articles/how-to-read-an-earnings-report/)

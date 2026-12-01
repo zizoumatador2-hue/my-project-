@@ -2,6 +2,7 @@
 title: "Ex-Dividend Date Explained (With Examples)"
 description: "Ex-dividend date explained: how it relates to the record and payment dates under T+1, why prices drop on the ex-date, and why dividend capture rarely pays."
 publishDate: 2026-11-29
+modifiedDate: 2026-12-01
 category: stock-market-triggers
 series: investor-guide
 primaryKeyword: "ex-dividend date explained"
@@ -130,6 +131,7 @@ This article is educational and is not personalized investment or tax advice.
 ## Related reading
 
 - [Are stock buybacks good for investors?](/articles/are-stock-buybacks-good/)
+- [What is a stock split and does it matter?](/articles/what-is-a-stock-split/)
 - [How to read an earnings report in 10 minutes](/articles/how-to-read-an-earnings-report/)
 - [What is earnings guidance and why does it move stocks?](/articles/what-is-earnings-guidance/)
 - [How interest rates affect stock valuations](/articles/how-interest-rates-affect-stock-valuations/)
