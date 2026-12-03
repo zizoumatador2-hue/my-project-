@@ -2,7 +2,7 @@
 title: "What Is APY? Annual Percentage Yield Explained With Examples"
 seoTitle: "What Is APY? Annual Percentage Yield Explained With Examples"
 description: "What APY means, how annual percentage yield is calculated, how it differs from APR and interest rate, and how to use APY to compare savings accounts and CDs."
-keywords: ["what is APY", "annual percentage yield", "APY vs APR", "APY vs interest rate", "savings account interest rates"]
+keywords: ["what is APY", "annual percentage yield", "APY vs APR", "APY vs interest rate", "savings account interest rates", "HYSA APY"]
 hub: banking
 topics: ["savings-accounts", "high-yield-savings", "cds"]
 published: 2026-09-11

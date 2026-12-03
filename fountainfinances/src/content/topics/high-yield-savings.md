@@ -2,7 +2,7 @@
 title: "High-Yield Savings Accounts"
 seoTitle: "High-Yield Savings Accounts: Rates, Pros, Cons & How They Work"
 description: "How high-yield savings accounts work, how rates are set, how they compare with regular savings and CDs, and what to check before opening an online account."
-keywords: ["high yield savings account", "best high yield savings accounts", "high yield savings account rates", "high interest savings account", "online high yield savings"]
+keywords: ["high yield savings account", "high yield savings account rates", "high interest savings account", "online high yield savings", "high yield accounts", "HYSA"]
 hub: banking
 order: 3
 summary: "Earn a meaningfully higher rate on savings without market risk."

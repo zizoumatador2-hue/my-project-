@@ -2,7 +2,7 @@
 title: "What Is a High-Yield Savings Account? How It Works and When to Use One"
 seoTitle: "What Is a High-Yield Savings Account? Pros, Cons & Rates"
 description: "What a high-yield savings account is, how its rates work, how it compares with regular savings, money market accounts and CDs, and what to check first."
-keywords: ["high yield savings account", "high interest savings account", "high yield savings account rates", "online high yield savings", "best high yield savings accounts"]
+keywords: ["high yield savings account", "what is a high yield savings account", "HYSA", "high interest savings account", "high yield savings account rates", "online high yield savings"]
 hub: banking
 topics: ["high-yield-savings", "savings-accounts", "online-banks"]
 published: 2026-09-05
@@ -38,14 +38,14 @@ sources:
   - title: "Topic No. 403, Interest Received"
     publisher: "Internal Revenue Service"
     url: "https://www.irs.gov/taxtopics/tc403"
-related: ["what-is-apy", "how-cds-work", "emergency-fund-guide"]
+related: ["what-is-apy", "how-cds-work", "emergency-fund-guide", "checking-vs-savings-account"]
 calculators: ["compound-interest", "emergency-fund"]
 comparisons: ["high-yield-savings-accounts"]
 ---
 
 If your savings sit in a traditional savings account at a large branch bank, there is a good chance they are earning very little. A **high-yield savings account** (HYSA) offers the same safety and easy access, but pays a much more competitive rate. For an emergency fund or money you are saving for the next few years, it is often the simplest upgrade you can make.
 
-This guide explains what makes a savings account “high-yield,” how the rates work, how safe the money is, and how to choose an account. For the math, use our [compound interest calculator](/calculators/compound-interest/).
+This guide explains what makes a savings account “high-yield,” how the rates work, how safe the money is, and how to choose an account. For the math, use our [compound interest calculator](/calculators/compound-interest/). For a broader overview of rates, pros and cons, see our [high-yield savings accounts hub](/high-yield-savings/).
 
 ## What “high-yield” means
 

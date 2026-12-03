@@ -13,7 +13,7 @@ Source: the owner's Google Keyword Planner export (United States, October 2026, 
 | 3 | Compare personal loans / lenders | personal loans compare (5,000, low); loans compare (5,000, low); personal loan lenders (5,000, low) | /best/personal-loans/ | Partly targeted |
 | 4 | Fixed-rate personal loans | personal loan fixed rate (5,000, low); personal loans with fixed interest rates (5,000, low) | none | Not targeted |
 | 5 | Calculator intents | personal loan payment calculator (5,000); personal loan interest rate calculator (5,000); loan calculator monthly payment (5,000, low) | /calculators/loan/ | Targeted |
-| 6 | Credit union personal loans | credit union personal loans (50,000, medium); credit union personal loan rates (5,000) | none | Not targeted |
+| 6 | Credit union personal loans | credit union personal loans (50,000, medium); credit union personal loan rates (5,000) | [/guides/credit-union-personal-loans/](/guides/credit-union-personal-loans/) | Targeted 2026-12-03 |
 | 7 | Personal loan terms and costs | personal loan terms (500, low); personal loans 7 years (500) | none | Not targeted |
 | 8 | Personal loan for a house down payment | personal loan for down payment variants (500s); down payment loans (5,000, low) | none | Not targeted; use HUD sources |
 | 9 | Personal loans for student loans | personal loans for student loans (5,000); related variant (500) | none | Not targeted; use StudentAid.gov |

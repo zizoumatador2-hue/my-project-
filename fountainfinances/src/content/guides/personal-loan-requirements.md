@@ -39,7 +39,7 @@ sources:
   - title: "Military Lending Act (MLA)"
     publisher: "Consumer Financial Protection Bureau"
     url: "https://www.consumerfinance.gov/consumer-tools/military-financial-lifecycle/military-lending-act-mla/"
-related: ["personal-loan-vs-credit-card", "what-is-debt-consolidation", "debt-to-income-ratio", "how-credit-scores-work", "how-to-improve-credit-score"]
+related: ["personal-loan-vs-credit-card", "credit-union-personal-loans", "what-is-debt-consolidation", "debt-to-income-ratio", "how-credit-scores-work", "how-to-improve-credit-score"]
 calculators: ["loan", "debt-consolidation"]
 comparisons: ["personal-loans"]
 ---
@@ -114,7 +114,7 @@ A practical approach is to prequalify with several lenders, compare the estimate
 - **Add a co-signer or co-borrower.** Some lenders allow it. That person becomes legally responsible for the debt, so treat the request seriously.
 - **Lower your credit utilization.** Paying down card balances before you apply can raise your score within a billing cycle or two. See our [credit score improvement guide](/guides/how-to-improve-credit-score/).
 - **Borrow less or choose a shorter term.** A smaller loan with a lower payment keeps your DTI down.
-- **Look at credit unions.** Federal credit unions are member-owned, and many offer personal loans to members with a range of credit profiles.
+- **Look at credit unions.** Federal credit unions are member-owned, and many offer personal loans to members with a range of credit profiles. See our guide to [credit union personal loans](/guides/credit-union-personal-loans/).
 - **Compare alternatives.** For card debt, a 0% balance transfer card or a nonprofit debt management plan may cost less. Our guide on [personal loans vs. credit cards](/guides/personal-loan-vs-credit-card/) compares the options.
 
 Servicemembers on active duty and their dependents have extra protection: under the Military Lending Act, the Military Annual Percentage Rate on most consumer loans cannot exceed 36%.
