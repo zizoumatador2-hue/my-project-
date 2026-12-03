@@ -2,6 +2,7 @@
 title: "What Is a Stock Split and Does It Matter?"
 description: "What is a stock split? How forward and reverse splits change share count and price but not value, how split-adjusted data works, and when a split is a warning."
 publishDate: 2026-12-01
+modifiedDate: 2026-12-03
 category: stock-market-triggers
 series: investor-guide
 primaryKeyword: "what is a stock split"
@@ -135,6 +136,7 @@ This article is educational and is not personalized investment advice.
 
 ## Related reading
 
+- [IPO lockup expiration explained](/articles/ipo-lockup-expiration-explained/)
 - [Ex-dividend date explained (with examples)](/articles/ex-dividend-date-explained/)
 - [Are stock buybacks good for investors?](/articles/are-stock-buybacks-good/)
 - [How to read an earnings report in 10 minutes](/articles/how-to-read-an-earnings-report/)
