@@ -477,7 +477,8 @@
       "category": "stock-market-triggers",
       "series": "market-trigger-breakdown",
       "image": "boardroom-earnings",
-      "status": "queued"
+      "status": "published",
+      "publishedOn": "2026-12-03"
     },
     {
       "n": 30,
