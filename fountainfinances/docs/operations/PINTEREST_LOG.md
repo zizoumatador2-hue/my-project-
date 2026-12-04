@@ -6,3 +6,4 @@ One line per Pin: date | URL | board | pin id
 2026-11-28 | /guides/what-is-debt-consolidation/ | 254383147641878103 | 254383078950681802
 2026-11-30 | /guides/personal-loan-vs-credit-card/ | 254383147641878103 | 254383078950822047
 2026-12-02 | /best/personal-loans/ | 254383147641878103 | 254383078950954797
+2026-12-04 | /guides/credit-union-personal-loans/ | 254383147641878103 | 254383078951096909
