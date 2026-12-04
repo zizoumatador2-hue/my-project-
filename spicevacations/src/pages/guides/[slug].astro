@@ -56,7 +56,7 @@ const primaryDest = dests[0];
 <Base title={d.metaTitle} description={d.metaDescription} ogType="article" noindex={d.noindex} canonical={d.canonical} schema={schema}>
   <PageHero title={d.title} crumbs={crumbs} media={d} pkey={`guides/${g.id}`} eyebrow={category?.data.name ?? 'Travel guide'}>
     <div class="meta-row">
-      <span>By the SpiceVacations Editorial Team</span>
+      <span>By <a href="/about/">Christopher Kunz</a>, editor</span>
       <span>Updated <time datetime={d.updated.toISOString()}>{fmtDate(d.updated)}</time></span>
       <span>{minutes} min read</span>
     </div>

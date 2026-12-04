@@ -1,6 +1,6 @@
 ---
 name: Sandals Royal Bahamian
-metaTitle: Sandals Royal Bahamian Couples Guide | SpiceVacations
+metaTitle: "Sandals Royal Bahamian: Couples-Only All-Inclusive in Nassau"
 metaDescription: Sandals Royal Bahamian is a couples-only all-inclusive on Nassau's Cable Beach with a private offshore island. Who it suits, what to expect and how to plan.
 scene: harbor
 palette: teal

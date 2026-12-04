@@ -94,7 +94,7 @@ export function article(opts: {
     articleSection: opts.section,
     inLanguage: 'en-US',
     mainEntityOfPage: { '@id': abs(opts.path) + '#webpage' },
-    author: { '@type': 'Organization', name: 'SpiceVacations Editorial Team', url: abs('/about/') },
+    author: { '@type': 'Person', name: 'Christopher Kunz', url: abs('/about/') },
     publisher: { '@id': ORG_ID },
   };
 }

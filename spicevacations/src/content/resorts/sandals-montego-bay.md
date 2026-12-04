@@ -1,7 +1,7 @@
 ---
 name: Sandals Montego Bay
-metaTitle: "Sandals Montego Bay: Couples Resort Guide | SpiceVacations"
-metaDescription: Sandals Montego Bay is a couples-only all-inclusive minutes from Jamaica's main airport, with overwater dining options and a long beach. Who it suits and tips.
+metaTitle: "Sandals Montego Bay: Couples-Only All-Inclusive Guide"
+metaDescription: "Sandals Montego Bay is a couples-only all-inclusive near Jamaica's main airport, scheduled to reopen Dec. 18, 2026 after Hurricane Melissa. Who it suits and tips."
 scene: overwater
 palette: gold
 imageAlt: Illustrated overwater structures on a calm Caribbean bay at golden hour
