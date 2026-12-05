@@ -2,7 +2,7 @@
 title: "How to Read an Earnings Report in 10 Minutes"
 description: "How to read an earnings report fast: check revenue and EPS against estimates, guidance, margins, cash flow and the call, in a 10-minute order of operations."
 publishDate: 2026-10-11
-modifiedDate: 2026-11-29
+modifiedDate: 2026-12-05
 category: stock-market-triggers
 series: investor-guide
 primaryKeyword: "how to read an earnings report"
@@ -169,6 +169,7 @@ This article is educational and is not personalized investment advice.
 - [Ex-dividend date explained (with examples)](/articles/ex-dividend-date-explained/)
 - [How inflation affects stocks](/articles/how-does-inflation-affect-stocks/)
 - [What happens to stocks when the Fed cuts rates](/articles/what-happens-to-stocks-when-the-fed-cuts-rates/)
+- [SEC filings that move stocks: 8-K, 10-Q, Form 4, 13D](/articles/sec-filings-that-move-stocks/)
 - [Stock market triggers: earnings and corporate news](/stock-market-triggers/)
 
 ## Sources
