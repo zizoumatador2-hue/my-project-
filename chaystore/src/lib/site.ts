@@ -8,7 +8,7 @@ export const SITE = {
   email: 'info@christopherkunz.com',
   contactUrl: 'https://info.christopherkunz.com',
   contactLabel: 'info.christopherkunz.com',
-  author: 'ChayStore Editorial Team',
+  author: 'Christopher Kunz',
   gaId: import.meta.env.PUBLIC_GA_ID ?? '',
 };
 
