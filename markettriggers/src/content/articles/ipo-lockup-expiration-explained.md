@@ -2,6 +2,7 @@
 title: "IPO Lockup Expiration Explained"
 description: "IPO lockup expiration explained: what a lockup period is, who is bound, why new stocks can drop when it ends, and how to find the terms in a prospectus."
 publishDate: 2026-12-03
+modifiedDate: 2026-12-05
 category: stock-market-triggers
 series: market-trigger-breakdown
 primaryKeyword: "ipo lockup expiration"
@@ -133,6 +134,7 @@ This article is educational and is not personalized investment advice.
 - [Why do stocks fall after earnings?](/articles/why-do-stocks-fall-after-earnings/)
 - [How to read an earnings report in 10 minutes](/articles/how-to-read-an-earnings-report/)
 - [What is the VIX?](/articles/what-is-the-vix/)
+- [SEC filings that move stocks: 8-K, 10-Q, Form 4, 13D](/articles/sec-filings-that-move-stocks/)
 - [Stock market triggers: earnings and corporate news](/stock-market-triggers/)
 
 ## Sources

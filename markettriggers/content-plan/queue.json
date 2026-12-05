@@ -494,7 +494,8 @@
       "category": "stock-market-triggers",
       "series": "investor-guide",
       "image": "notebook-chart",
-      "status": "queued"
+      "status": "published",
+      "publishedOn": "2026-12-05"
     },
     {
       "n": 31,
