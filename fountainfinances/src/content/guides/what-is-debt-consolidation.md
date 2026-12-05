@@ -33,7 +33,7 @@ sources:
   - title: "Direct Consolidation Loans"
     publisher: "Federal Student Aid, U.S. Department of Education"
     url: "https://studentaid.gov/manage-loans/consolidation"
-related: ["how-to-pay-off-credit-card-debt", "debt-payoff-strategies", "personal-loan-vs-credit-card", "personal-loan-requirements"]
+related: ["personal-loan-requirements", "what-is-apr", "how-to-pay-off-credit-card-debt", "debt-payoff-strategies", "personal-loan-vs-credit-card"]
 calculators: ["debt-consolidation", "loan", "credit-card-payoff"]
 comparisons: ["personal-loans", "balance-transfer-credit-cards"]
 ---

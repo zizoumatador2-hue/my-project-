@@ -33,7 +33,7 @@ sources:
   - title: "Owning a Home: Loan Estimate explainer"
     publisher: "Consumer Financial Protection Bureau"
     url: "https://www.consumerfinance.gov/owning-a-home/loan-estimate/"
-related: ["what-is-apy", "how-credit-card-interest-works", "personal-loan-vs-credit-card"]
+related: ["personal-loan-requirements", "what-is-debt-consolidation", "what-is-apy", "how-credit-card-interest-works", "personal-loan-vs-credit-card"]
 calculators: ["loan", "credit-card-payoff", "mortgage"]
 ---
 
