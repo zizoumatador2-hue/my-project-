@@ -50,7 +50,7 @@ export const article = (o: { title: string; description: string; path: string; p
   datePublished: o.published,
   dateModified: o.modified,
   inLanguage: 'en-US',
-  author: { '@type': 'Organization', name: SITE.author, url: abs('/about/') },
+  author: { '@type': 'Person', name: SITE.author, url: abs('/about/') },
   publisher: { '@id': `${SITE.url}/#org` },
   ...(o.image ? { image: abs(o.image) } : {}),
 });
