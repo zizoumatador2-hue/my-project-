@@ -2,6 +2,7 @@
 title: "SEC Filings That Move Stocks: 8-K, 10-Q, Form 4, 13D"
 description: "SEC filings explained: what the 8-K, 10-Q, 10-K, Form 4 and Schedule 13D disclose, how fast each must be filed, and why some of them move stock prices."
 publishDate: 2026-12-05
+modifiedDate: 2026-12-07
 category: stock-market-triggers
 series: investor-guide
 primaryKeyword: "sec filings explained"
@@ -140,6 +141,7 @@ This article is educational and is not personalized investment advice.
 - [How to read an earnings report in 10 minutes](/articles/how-to-read-an-earnings-report/)
 - [GAAP vs. adjusted earnings](/articles/gaap-vs-adjusted-earnings/)
 - [IPO lockup expiration explained](/articles/ipo-lockup-expiration-explained/)
+- [Insider buying and selling: what Form 4 tells you](/articles/insider-buying-and-selling/)
 - [Are stock buybacks good for investors?](/articles/are-stock-buybacks-good/)
 - [What is earnings guidance?](/articles/what-is-earnings-guidance/)
 - [Stock market triggers: earnings and corporate news](/stock-market-triggers/)
