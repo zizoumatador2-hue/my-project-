@@ -21,7 +21,7 @@ const faqs = [
   },
 ];
 ---
-<CalculatorLayout slug="credit-card-payoff" faqs={faqs}>
+<CalculatorLayout slug="credit-card-payoff" updated="2026-12-08" faqs={faqs}>
   <form slot="form" class="calc-form" id="cc-form" novalidate>
     <fieldset>
       <legend>Your card</legend>
@@ -58,6 +58,18 @@ const faqs = [
 
   <h2>Why the payment amount matters so much</h2>
   <p>Credit card interest compounds on whatever balance remains. On a $6,500 balance at 22.9% APR, the first month’s interest is about $124. A $150 payment leaves only $26 to reduce the balance, while a $300 payment puts $176 toward it, which is why a modest increase in your payment can cut payoff time by years.</p>
+  <div class="table-scroll">
+    <table>
+      <caption>$6,500 at 22.9% APR, no new charges</caption>
+      <thead><tr><th scope="col">Monthly payment</th><th scope="col">Months to pay off</th><th scope="col">Total interest</th></tr></thead>
+      <tbody>
+        <tr><td>$150</td><td>93 (7 yrs 9 mo)</td><td>About $7,419</td></tr>
+        <tr><td>$250</td><td>37 (3 yrs 1 mo)</td><td>About $2,566</td></tr>
+        <tr><td>$300</td><td>29 (2 yrs 5 mo)</td><td>About $1,968</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Going from $150 to $250 a month saves about $4,850 in interest and more than four and a half years. Interest is calculated monthly at APR ÷ 12; card issuers usually use a daily rate on the average daily balance, so your statement may differ by a few dollars.</p>
 
   <h2>Strategies to pay off card debt faster</h2>
   <ul>

@@ -21,7 +21,7 @@ const faqs = [
   },
 ];
 ---
-<CalculatorLayout slug="cd" faqs={faqs}>
+<CalculatorLayout slug="cd" updated="2026-12-08" faqs={faqs}>
   <form slot="form" class="calc-form" id="cd-form" novalidate>
     <fieldset>
       <legend>Certificate of deposit</legend>
@@ -55,6 +55,8 @@ const faqs = [
   <h2>How to use the CD calculator</h2>
   <p>Enter the amount you plan to deposit, the <strong>annual percentage yield (APY)</strong> the bank or credit union is offering and the term in months. The calculator shows what the certificate will be worth at maturity and how much interest it will earn. Add your marginal tax rate to see a rough after-tax figure.</p>
 
+  <h3>Worked example</h3>
+  <p>With the default inputs, $10,000 at 4.00% APY for 12 months earns $10,000 × 0.04 = <strong>$400</strong>, for $10,400 at maturity. At a 22% marginal tax rate, about $88 goes to federal income tax, leaving about $312. Because the APY already includes compounding, an 18-month term isn't 1.5 × $400: it is $10,000 × (1.04<sup>1.5</sup> − 1) = about $606. If you might need the money early, check the penalty first: a 90-day interest penalty on this CD would be about $99, which is more than the interest earned in the first two months (see the <a href="/best/cd-accounts/">early withdrawal example</a>).</p>
   <h2>Is a CD right for your money?</h2>
   <p>A <strong>certificate of deposit</strong> pays a fixed rate for a fixed term in exchange for leaving the money untouched. That makes CDs useful for savings with a known date (a down payment next year, a tuition bill, a planned purchase) and for locking in a rate if you expect rates to fall.</p>
   <ul>

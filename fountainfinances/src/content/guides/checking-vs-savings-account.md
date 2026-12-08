@@ -6,7 +6,7 @@ keywords: ["checking vs savings account", "checking accounts", "savings account"
 hub: banking
 topics: ["checking-accounts", "savings-accounts", "money-management"]
 published: 2026-09-06
-updated: 2026-09-28
+updated: 2026-12-08
 author: editorial-team
 quickAnswer: "A checking account is built for spending (debit card purchases, bill payments and direct deposits) and usually pays little or no interest. A savings account is built for holding money you are not spending and pays interest. Most people should have both: checking for bills and daily spending, savings for emergencies and goals."
 takeaways:
@@ -91,6 +91,16 @@ This “pay yourself first” setup means saving happens before spending. It is 
 - **Savings:** your [emergency fund](/guides/emergency-fund-guide/) (three to six months of essential expenses) plus money for short-term goals.
 
 Anything beyond what you need in checking is usually better in savings, where it earns interest.
+
+**Example.** Say your bills and spending come to $3,200 a month and you keep a $500 buffer, so checking needs about $3,700. If $10,000 sits in checking, the extra $6,300 is doing very little:
+
+| Where the extra $6,300 sits | Rate (hypothetical) | Interest in a year |
+|---|---|---|
+| Checking that pays no interest | 0% | $0 |
+| Traditional savings | 0.40% APY | About $25 ($6,300 × 0.004) |
+| High-yield savings | 3.50% APY | About $221 ($6,300 × 0.035) |
+
+The rates are examples only. Savings rates are variable and change often, and the FDIC publishes the current [national average rates](https://www.fdic.gov/national-rates-and-rate-caps) if you want a benchmark for your own account.
 
 ## Linking accounts for overdraft protection
 

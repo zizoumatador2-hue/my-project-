@@ -321,7 +321,9 @@ export function autoLoan(i: {
   const tax = taxable * (i.salesTaxPct / 100);
   const financed = Math.max(0, i.price + tax + i.fees - i.downPayment - i.tradeIn);
   const s = loanSummary(financed, i.aprPct, i.months);
-  return { tax, financed, ...s, totalCost: s.totalPaid + i.downPayment + i.tradeIn };
+  // Price, tax and fees plus interest. Adding the down payment and trade-in to what is repaid
+  // overstates the cost when they exceed the price (the amount financed is floored at $0).
+  return { tax, financed, ...s, totalCost: i.price + tax + i.fees + s.totalInterest };
 }
 
 export function homeEquity(i: { homeValue: number; mortgageBalance: number; maxCltvPct: number }) {

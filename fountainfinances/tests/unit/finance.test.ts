@@ -120,6 +120,17 @@ test('auto loan taxes the price net of trade-in', () => {
   near(r.financed, 24_000);
 });
 
+test('auto loan total cost is price, tax, fees and interest, even when cash down exceeds the price', () => {
+  const base = { price: 32_000, tradeIn: 0, salesTaxPct: 6.5, fees: 900, aprPct: 7.5, months: 60 };
+  const r = autoLoan({ ...base, downPayment: 4_000 });
+  near(r.financed, 30_980);
+  near(r.payment, 620.78);
+  near(r.totalCost, 32_000 + 2_080 + 900 + r.totalInterest);
+  const cash = autoLoan({ ...base, downPayment: 40_000 });
+  assert.equal(cash.financed, 0);
+  near(cash.totalCost, 34_980);
+});
+
 test('home equity borrowing limit', () => {
   const r = homeEquity({ homeValue: 400_000, mortgageBalance: 250_000, maxCltvPct: 85 });
   near(r.borrowable, 90_000);

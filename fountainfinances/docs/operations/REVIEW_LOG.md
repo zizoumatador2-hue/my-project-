@@ -1,16 +1,16 @@
 # Weekly quality review log
 
-Scope: every guide in `src/content/guides/`, every comparison page (`src/content/comparisons/`, served at `/best/<slug>/`) and every calculator page (`src/pages/calculators/`, excluding the index). Legal, about, contact, search, admin, tag, archive, hub and topic pages are excluded. 61 pages in total since `personal-loan-requirements` was added (2026-11), sorted by slug (ties broken by type) and split into 5 cohorts (13, then 12 each):
+Scope: every guide in `src/content/guides/`, every comparison page (`src/content/comparisons/`, served at `/best/<slug>/`) and every calculator page (`src/pages/calculators/`, excluding the index). Legal, about, contact, search, admin, tag, archive, hub and topic pages are excluded. 62 pages in total since `credit-union-personal-loans` was added (2026-12), sorted by slug (ties broken by type) and split into 5 cohorts (13, 13, then 12 each):
 
 | Cohort | Positions | First slug to last slug |
 |---|---|---|
 | 0 | 1-13 | 50-30-20-rule to credit-cards-for-beginners (comparison) |
-| 1 | 14-25 | credit-utilization-ratio to home-affordability (calculator) |
-| 2 | 26-37 | home-equity (calculator) to how-to-freeze-your-credit |
-| 3 | 38-49 | how-to-improve-credit-score to personal-loan-vs-credit-card |
-| 4 | 50-61 | personal-loans (comparison) to what-is-debt-consolidation |
+| 1 | 14-26 | credit-union-personal-loans to home-affordability (calculator) |
+| 2 | 27-38 | home-equity (calculator) to how-to-freeze-your-credit |
+| 3 | 39-50 | how-to-improve-credit-score to personal-loan-vs-credit-card |
+| 4 | 51-62 | personal-loans (comparison) to what-is-debt-consolidation |
 
-The 60-page split used before 2026-12-01 is kept in the entries below for reference.
+The 60-page and 61-page splits used before 2026-12-08 are kept in the entries below for reference.
 
 This week's cohort = ISO week number mod 5.
 
@@ -268,4 +268,46 @@ Deferred. The one new search intent found ("roth ira income limits 2027") belong
 - `npm run build`: ok
 - `npm run qa`: passed (124 pages, 201 unique external links)
 - `npm test`: 30/30 passed
+- `CHROMIUM_PATH=/opt/pw-browsers/chromium npx playwright test`: 17 passed, 1 skipped (by design)
+
+---
+
+## 2026-12-08 (ISO week 2026-W50, cohort 0)
+
+Step 0: Checked out `ccr-4c37af84-sa32vb` from origin (the sandbox started on a detached HEAD from another branch). The 2026-12-01 cohort 4 review is in `origin/ccr-4c37af84-sa32vb` (commit a4bfa57), so nothing needed reapplying. `ci.yml`, `fountainfinances.yml` and `live-check.yml` already use `ubuntu-24.04`.
+
+Cohort: 62 pages (43 guides, 6 comparisons, 13 calculators), re-split because a guide was added; see the table at the top. 50 mod 5 = 0, positions 1-13 (the same 13 pages as cohort 0 under the old split). Last reviewed 2026-11-15, so this pass looked for what that pass left: misleading comparisons, pages without a worked example and calculator edge cases.
+
+### Pages reviewed (13)
+
+| # | Page | Result |
+|---|---|---|
+| 1 | /guides/50-30-20-rule/ | Minor: added the arithmetic for counting payroll 401(k) deductions toward the 20% ($4,600 take-home + $400 = $5,000; $1,000 target, $600 left to transfer). Date unchanged. |
+| 2 | /calculators/auto-loan/ | Calculator bug fixed: "Total cost of the car" was repaid amount + down payment + trade-in, so when cash down exceeded the price (amount financed floored at $0) it overstated the cost ($40,000 down on a $34,980 out-the-door car showed $40,000). It is now price + tax + fees + interest, identical in every normal case. Unit test added; confirmed in the browser ($41,247 default unchanged; $34,980 with $40,000 down). Added a worked example on the default inputs ($30,980 financed, $620.78, about $6,267 interest, 84-month comparison) and a note that trade-in tax treatment varies by state, linking the car loan interest deduction in the auto loan guide. Updated date changed. |
+| 3 | /best/balance-transfer-credit-cards/ | Reviewed; no change needed. $6,000 three-offer table recomputed ($1,680 / $780 / $0 left). Product entries carry no hard-coded intro periods or fees to go stale. |
+| 4 | /calculators/budget/ | Reviewed; no change needed. Zero income, negative remainder and tips rechecked. |
+| 5 | /calculators/cd/ | Improved: added a worked example ($400 on $10,000 at 4.00% APY, about $312 after 22% tax, why 18 months is about $606 and not $600, and the about $99 90-day penalty) linking the CD comparison's early withdrawal example. Updated date changed. |
+| 6 | /best/cd-accounts/ | Reviewed; no change needed. Early withdrawal example ($65.58 / $98.63 / $9,966.95) and the Regulation D seven-day minimum rechecked. |
+| 7 | /guides/cd-ladder/ | Accuracy fix: the page compared the ladder's first-round interest ($1,223.55) with a single 5-year CD's five-year growth ($12,166.53), which overstated the ladder's cost about twentyfold because the short rungs' reinvestment was left out. Added a table that follows each rung to the end of year five at the same hypothetical 4.00% rollover rate: $12,119.80, about $47 less than the single CD. Updated date changed. |
+| 8 | /best/checking-accounts/ | Improved: the page had no example or figures. Added a yearly fee cost table (hypothetical $12 monthly fee and two out-of-network ATM withdrawals a month: $144 + $132 = $276) and an overdraft section stating the Regulation E opt-in rule for ATM and one-time debit card transactions (and that it doesn't cover checks or recurring payments), cited to 12 CFR 1005.17 on consumerfinance.gov and confirmed by web search. Linked the overdraft guide. Updated date changed. |
+| 9 | /guides/checking-vs-savings-account/ | Improved: added a worked example for "how much to keep in checking" ($3,200 + $500 buffer; the extra $6,300 earns $0 / about $25 / about $221 at hypothetical 0% / 0.40% / 3.50%) with a link to the FDIC national rates benchmark. Updated date changed. |
+| 10 | /calculators/compound-interest/ | Reviewed; no change needed. Page example rechecked; fractional years and daily compounding behave correctly. |
+| 11 | /calculators/credit-card-payoff/ | Improved: the $150 vs $300 example only showed the first month. Added a table on the page's own $6,500 / 22.9% balance ($150: 93 months, about $7,419; $250: 37 months, about $2,566; $300: 29 months, about $1,968) and a note that issuers use a daily rate, so statements can differ slightly. Updated date changed. |
+| 12 | /guides/credit-card-rewards-explained/ | Minor: added the break-even for the premium card in the example (grocery and dining spending above about $9,834 a year: $200 + 0.03x - $95 > $400). Table recomputed. Date unchanged. |
+| 13 | /best/credit-cards-for-beginners/ | Reviewed; no change needed. Utilization example ($150 / $300 = 50%; $90 and $30 thresholds) rechecked. |
+
+### New content
+Deferred. No new search intent in this cohort came up that an existing page doesn't already cover: "CD ladder vs. single CD" and "how much to keep in checking" are answered on the pages above, now with worked examples. A separate page would duplicate them.
+
+### Sources and links
+- Added: Regulation E 12 CFR 1005.17 on consumerfinance.gov (URL from web search results; same pattern as the Regulation Z link already cited). The FDIC national rates URL was already cited on the checking vs. savings page.
+- Not fetched directly: the sandbox proxy blocks consumerfinance.gov, fdic.gov and fountainfinances.com. The deploy workflow's external link check covers them.
+- Not used: a November 2026 national savings rate (0.39%) found only on a secondary site; the checking vs. savings example uses labeled hypothetical rates instead.
+
+### Tests run (in fountainfinances/)
+- `npm ci`: ok
+- `npm run check`: 0 errors, 0 warnings
+- `npm run build`: ok
+- `npm run qa`: passed (126 pages, 207 unique external links)
+- `npm test`: 31/31 passed (one new auto loan test)
 - `CHROMIUM_PATH=/opt/pw-browsers/chromium npx playwright test`: 17 passed, 1 skipped (by design)

@@ -21,7 +21,7 @@ const faqs = [
   },
 ];
 ---
-<CalculatorLayout slug="auto-loan" faqs={faqs}>
+<CalculatorLayout slug="auto-loan" faqs={faqs} updated="2026-12-08">
   <form slot="form" class="calc-form" id="auto-form" novalidate>
     <fieldset>
       <legend>Vehicle and trade-in</legend>
@@ -66,6 +66,9 @@ const faqs = [
   <h2>How the auto loan calculator works</h2>
   <p>Enter the car’s price, your down payment and trade-in, your state’s sales tax rate and any fees. The calculator determines the <strong>amount financed</strong> (price plus tax and fees, minus cash down and trade-in) and applies the APR and term to estimate the monthly payment and total interest.</p>
   <p>The comparison table shows how the same purchase looks at different loan lengths, which makes the trade-off between a lower payment and a higher total cost easy to see.</p>
+  <h3>Worked example with the default numbers</h3>
+  <p>A $32,000 car with 6.5% sales tax ($2,080) and $900 in fees, minus $4,000 down, leaves <strong>$30,980 financed</strong>. At 7.5% APR for 60 months the payment is about <strong>$620.78</strong>, and 60 payments total about $37,247, so interest comes to about <strong>$6,267</strong>. The car's total cost is $32,000 + $2,080 + $900 + $6,267 = about $41,247. Stretching the same loan to 84 months lowers the payment to about $475 but raises interest to about $8,935.</p>
+  <p>The calculator applies sales tax to the price minus the trade-in, which is how most states treat trade-ins, but not all do. If your loan is for a new, US-assembled vehicle bought for personal use, some of the interest may be deductible for tax years 2025 to 2028; <a href="/guides/how-auto-loans-work/">how auto loans work</a> explains the limits.</p>
 
   <h2>Tips for a lower total cost</h2>
   <ul>

@@ -6,7 +6,7 @@ keywords: ["cd ladder", "how to build a cd ladder", "cd ladder strategy", "cd la
 hub: banking
 topics: ["cds", "savings-accounts", "high-yield-savings"]
 published: 2026-10-05
-updated: 2026-10-05
+updated: 2026-12-08
 author: editorial-team
 quickAnswer: "A CD ladder spreads your savings across several certificates of deposit with staggered maturity dates, for example, 1, 2, 3, 4 and 5 years. As each CD matures, you either use the money or reinvest it in a new long-term CD. The result is regular access to part of your cash while most of it earns longer-term rates."
 takeaways:
@@ -93,7 +93,20 @@ The APYs below are **hypothetical** and chosen only to illustrate the math; chec
 
 From year one onward, about $2,000 plus interest becomes available every year. If you reinvest each maturing rung in a new 5-year CD, the whole ladder gradually earns the 5-year rate.
 
-For comparison, putting the full $10,000 in a single 5-year CD at 4.00% would grow to about **$12,166.53**: more interest, but no access to any of it for five years without an early withdrawal penalty. You can run your own scenarios in our [CD calculator](/calculators/cd/).
+### Ladder vs. one 5-year CD after five years
+
+The $1,223.55 above is only the first round of interest. To compare fairly with a single 5-year CD, follow the ladder to the end of year five, assuming each maturing rung is rolled into a new 5-year CD at the same hypothetical 4.00% APY and counting interest accrued so far on the CDs that haven't matured yet:
+
+| Rung | First CD | Then in a new 5-year CD | Value at end of year 5 |
+|---|---|---|---|
+| 1 | $2,072.00 after 1 year | 4 years: $2,072.00 × 1.04⁴ | $2,423.95 |
+| 2 | $2,150.74 after 2 years | 3 years: $2,150.74 × 1.04³ | $2,419.29 |
+| 3 | $2,236.77 after 3 years | 2 years: $2,236.77 × 1.04² | $2,419.29 |
+| 4 | $2,330.73 after 4 years | 1 year: $2,330.73 × 1.04 | $2,423.96 |
+| 5 | $2,433.31 after 5 years | (just matured) | $2,433.31 |
+| **Total** | | | **$12,119.80** |
+
+A single 5-year CD at 4.00% grows to about **$12,166.53**, so in this example the ladder gives up about $47 over five years in exchange for having $2,000 or more come due every year instead of nothing until year five. The gap depends on the spread between short and long rates, and on what 5-year rates are when each rung rolls over, which nobody knows in advance. If you would break the single CD early even once, its penalty would likely cost more than that gap. You can run your own scenarios in our [CD calculator](/calculators/cd/).
 
 ## Other ladder designs
 

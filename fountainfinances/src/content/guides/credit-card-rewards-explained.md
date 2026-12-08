@@ -83,7 +83,7 @@ Spending mix: $6,000 groceries, $3,000 dining, $2,000 gas, $9,000 everything els
 
 *Hypothetical cards for illustration. Actual earning rates, caps and fees vary.*
 
-In this example, the simple flat-rate card wins. With heavier grocery and dining spending (or higher-value travel redemptions) the premium card could come out ahead. That is why you should run your own numbers.
+In this example, the simple flat-rate card wins. On $20,000 of spending, the premium card earns 1% on everything ($200) plus 3 extra cents on each grocery and dining dollar, minus the $95 fee. It beats the flat card's $400 only when $200 + 0.03 × (groceries and dining) − $95 is more than $400, which means grocery and dining spending above about $9,834 a year ($295 ÷ 0.03). Higher-value travel redemptions would lower that threshold. That is why you should run your own numbers.
 
 ## Sign-up bonuses
 
