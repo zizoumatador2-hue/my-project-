@@ -9,3 +9,4 @@ One line per Pin: date | URL | board | pin id
 2026-12-04 | /guides/credit-union-personal-loans/ | 254383147641878103 | 254383078951096909
 2026-12-06 | /guides/how-to-pay-off-credit-card-debt/ | 254383147641878103 | 254383078951251830
 2026-12-08 | /guides/debt-payoff-strategies/ | 254383147641878103 | 254383078951411298
+2026-12-10 | /guides/fixed-rate-personal-loans/ | 254383147641878103 | 254383078951550445
