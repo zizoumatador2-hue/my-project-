@@ -33,7 +33,7 @@ sources:
   - title: "Owning a Home: Loan Estimate explainer"
     publisher: "Consumer Financial Protection Bureau"
     url: "https://www.consumerfinance.gov/owning-a-home/loan-estimate/"
-related: ["personal-loan-requirements", "what-is-debt-consolidation", "what-is-apy", "how-credit-card-interest-works", "personal-loan-vs-credit-card"]
+related: ["personal-loan-requirements", "fixed-rate-personal-loans", "what-is-debt-consolidation", "what-is-apy", "how-credit-card-interest-works", "personal-loan-vs-credit-card"]
 calculators: ["loan", "credit-card-payoff", "mortgage"]
 ---
 
@@ -97,7 +97,7 @@ For example, a 4.00% interest rate compounded daily works out to an APY of about
 
 ## Fixed vs. variable APR
 
-- **Fixed APR:** stays the same for the life of the loan. Common for personal loans, auto loans and fixed-rate mortgages.
+- **Fixed APR:** stays the same for the life of the loan. Common for personal loans, auto loans and fixed-rate mortgages. See [how fixed-rate personal loans work](/guides/fixed-rate-personal-loans/) for a worked comparison.
 - **Variable APR:** changes with an index. Common for credit cards, HELOCs and adjustable-rate mortgages. Your payment can rise when rates rise.
 
 ## What affects the APR you are offered

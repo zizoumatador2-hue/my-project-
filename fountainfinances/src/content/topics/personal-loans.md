@@ -6,10 +6,10 @@ keywords: ["personal loans", "best personal loans", "personal loan rates", "pers
 hub: loans
 order: 1
 summary: "Fixed-rate installment loans for consolidation, repairs and big expenses."
-updated: 2026-09-28
+updated: 2026-12-10
 calculators: ["loan", "debt-consolidation"]
 comparisons: ["personal-loans"]
-guides: ["personal-loan-vs-credit-card", "what-is-apr", "what-is-debt-consolidation"]
+guides: ["personal-loan-requirements", "fixed-rate-personal-loans", "credit-union-personal-loans", "personal-loan-vs-credit-card", "what-is-apr", "what-is-debt-consolidation"]
 faqs:
   - q: "What are personal loans used for?"
     a: "Common uses include consolidating credit card debt, home repairs, medical bills, moving costs and large planned purchases. Most personal loans are unsecured and can be used for most personal purposes."
@@ -42,4 +42,4 @@ Run the numbers with our [personal loan calculator](/calculators/loan/) and see 
 
 ## Personal loans for bad credit
 
-If your credit is limited or damaged, consider a credit union, a secured loan backed by savings, or a co-signer with strong credit. Be cautious of lenders advertising “no credit check” loans with very high costs, and read the FTC’s guidance on spotting [advance-fee loan scams](https://consumer.ftc.gov/).
+If your credit is limited or damaged, consider a credit union, a secured loan backed by savings, or a co-signer with strong credit. Be cautious of lenders advertising “no credit check” loans with very high costs, and read the FTC’s guidance on spotting [advance-fee loan scams](https://consumer.ftc.gov/articles/what-know-about-advance-fee-loans).

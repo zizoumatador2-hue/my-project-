@@ -999,5 +999,17 @@
     "color": "#e8f8f8",
     "width": 1600,
     "height": 900
+  },
+  "guide-fixed-rate-personal-loans": {
+    "id": 481118005,
+    "query": "minimalist editorial photograph of a light oak table by a window in a calm home, a",
+    "alt": "A closed leather folder with a pen, a coffee cup and two small potted plants on a sunlit oak table by a window",
+    "photographer": "Fountain Finances",
+    "photographerUrl": "https://fountainfinances.com/",
+    "pageUrl": "https://fountainfinances.com/",
+    "source": "original",
+    "color": "#d8d8d8",
+    "width": 1600,
+    "height": 900
   }
 }

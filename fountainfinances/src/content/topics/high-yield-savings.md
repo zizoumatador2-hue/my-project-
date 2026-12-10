@@ -6,7 +6,7 @@ keywords: ["high yield savings account", "high yield savings account rates", "hi
 hub: banking
 order: 3
 summary: "Earn a meaningfully higher rate on savings without market risk."
-updated: 2026-09-28
+updated: 2026-12-10
 calculators: ["compound-interest", "emergency-fund"]
 comparisons: ["high-yield-savings-accounts"]
 guides: ["what-is-a-high-yield-savings-account", "what-is-apy", "how-compound-interest-works"]
@@ -17,6 +17,8 @@ faqs:
     a: "Online banks typically have lower costs than banks with large branch networks and compete for deposits by offering higher rates."
   - q: "Can the rate on a high-yield savings account change?"
     a: "Yes. Rates are variable and can rise or fall, often in line with changes in the federal funds rate. If you want a fixed rate, consider a CD."
+  - q: "Can anyone open a high-yield savings account?"
+    a: "Most adults who can verify their identity can apply. Under the federal Customer Identification Program rule, a bank must collect your name, date of birth, address and an identification number, such as a Social Security number for U.S. persons, before it opens an account. Beyond that, each bank or credit union sets its own rules, such as minimum deposits, age limits or membership requirements, and it can decline an application."
 ---
 
 ## What makes a savings account “high-yield”

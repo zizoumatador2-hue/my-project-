@@ -39,7 +39,7 @@ sources:
   - title: "Military Lending Act (MLA)"
     publisher: "Consumer Financial Protection Bureau"
     url: "https://www.consumerfinance.gov/consumer-tools/military-financial-lifecycle/military-lending-act-mla/"
-related: ["what-is-apr", "personal-loan-vs-credit-card", "credit-union-personal-loans", "what-is-debt-consolidation", "debt-to-income-ratio", "how-credit-scores-work", "how-to-improve-credit-score"]
+related: ["what-is-apr", "personal-loan-vs-credit-card", "credit-union-personal-loans", "fixed-rate-personal-loans", "what-is-debt-consolidation", "debt-to-income-ratio", "how-credit-scores-work", "how-to-improve-credit-score"]
 calculators: ["loan", "debt-consolidation"]
 comparisons: ["personal-loans"]
 ---
