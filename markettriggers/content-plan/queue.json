@@ -545,7 +545,8 @@
       "category": "market-sectors",
       "series": "sector-impact",
       "image": "skyline-sunrise",
-      "status": "queued"
+      "status": "published",
+      "publishedOn": "2026-12-11"
     },
     {
       "n": 34,

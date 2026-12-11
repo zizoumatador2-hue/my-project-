@@ -2,7 +2,7 @@
 title: "What Happens to Stocks When the Fed Cuts Rates?"
 description: "Fed rate cuts can lift stocks or arrive during a selloff. What decides the outcome is why the Fed is cutting, how much was priced in, and what it signals next."
 publishDate: 2026-10-09
-modifiedDate: 2026-11-21
+modifiedDate: 2026-12-11
 category: market-events
 series: economic-event-explained
 primaryKeyword: "what happens to stocks when the fed cuts rates"
@@ -116,6 +116,7 @@ This article is general education, not personalized financial advice.
 
 ## Related reading
 
+- [Which sectors do best when interest rates fall?](/articles/which-sectors-do-best-when-rates-fall/)
 - [What is the Fed dot plot and how to read it](/articles/what-is-the-fed-dot-plot/)
 - [Stock market correction vs. bear market: what's the difference?](/articles/stock-market-correction-vs-bear-market/)
 - [How interest rates affect stock valuations](/articles/how-interest-rates-affect-stock-valuations/)
