@@ -2,7 +2,7 @@
 title: "Cyclical vs. Defensive Stocks Explained"
 description: "Cyclical vs defensive stocks: which sectors rise and fall with the economy, why staples and utilities hold up in slowdowns, and what 2022 taught about both."
 publishDate: 2026-12-09
-modifiedDate: 2026-12-11
+modifiedDate: 2026-12-13
 category: market-sectors
 series: sector-impact
 primaryKeyword: "cyclical vs defensive stocks"
@@ -135,6 +135,7 @@ This article is educational and is not personalized investment advice.
 
 ## Related reading
 
+- [How oil prices affect the stock market](/articles/how-oil-prices-affect-the-stock-market/)
 - [Which sectors do best when interest rates fall?](/articles/which-sectors-do-best-when-rates-fall/)
 - [How interest rates affect stock valuations](/articles/how-interest-rates-affect-stock-valuations/)
 - [How does inflation affect stocks?](/articles/how-does-inflation-affect-stocks/)

@@ -562,7 +562,8 @@
       "category": "market-sectors",
       "series": "sector-impact",
       "image": "oil-pumpjacks",
-      "status": "queued"
+      "status": "published",
+      "publishedOn": "2026-12-13"
     },
     {
       "n": 35,
