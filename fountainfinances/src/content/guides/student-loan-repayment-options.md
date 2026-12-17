@@ -6,7 +6,7 @@ keywords: ["student loan repayment", "student loan options", "how student loans 
 hub: loans
 topics: ["student-loans"]
 published: 2026-09-22
-updated: 2026-12-01
+updated: 2026-12-17
 author: editorial-team
 quickAnswer: "Federal student loans can be repaid on a fixed standard plan or an income-driven plan that ties payments to your income, and some borrowers qualify for forgiveness programs such as Public Service Loan Forgiveness. Federal repayment rules changed under 2025 legislation, so confirm which plans apply to your loans at StudentAid.gov. Private loans follow the terms in your loan agreement."
 takeaways:
@@ -44,7 +44,7 @@ sources:
   - title: "Student loans"
     publisher: "Consumer Financial Protection Bureau"
     url: "https://www.consumerfinance.gov/consumer-tools/student-loans/"
-related: ["what-is-apr", "debt-payoff-strategies", "financial-planning-for-beginners"]
+related: ["personal-loans-for-student-loans", "what-is-apr", "debt-payoff-strategies", "financial-planning-for-beginners"]
 calculators: ["student-loan", "loan"]
 ---
 
@@ -120,7 +120,7 @@ Call your lender early if you are struggling: options are more limited than for 
 **Refinancing** replaces one or more student loans with a new private loan, ideally at a lower rate.
 
 - **Private loans:** refinancing can make sense if you qualify for a lower rate.
-- **Federal loans:** refinancing into a private loan **permanently forfeits** federal benefits: income-driven repayment, deferment and forbearance options, and forgiveness programs. Only consider it if you are confident you will not need those protections.
+- **Federal loans:** refinancing into a private loan **permanently forfeits** federal benefits: income-driven repayment, deferment and forbearance options, and forgiveness programs. Only consider it if you are confident you will not need those protections. The same applies if you pay off federal loans with a personal loan; our guide to [personal loans for student loans](/guides/personal-loans-for-student-loans/) runs the numbers.
 
 Federal loans can also be combined through a **Direct Consolidation Loan**, which simplifies payments but uses a weighted average interest rate (rounded up slightly) rather than lowering it.
 

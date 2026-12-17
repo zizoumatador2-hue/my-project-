@@ -42,7 +42,7 @@ sources:
   - title: "12 CFR 1026.18, Content of disclosures (Regulation Z)"
     publisher: "Electronic Code of Federal Regulations"
     url: "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-C/section-1026.18"
-related: ["personal-loan-requirements", "what-is-apr", "credit-union-personal-loans", "personal-loan-vs-credit-card", "what-is-debt-consolidation", "hard-vs-soft-credit-inquiry"]
+related: ["personal-loan-requirements", "what-is-apr", "credit-union-personal-loans", "personal-loan-vs-credit-card", "what-is-debt-consolidation", "hard-vs-soft-credit-inquiry", "personal-loans-for-student-loans"]
 calculators: ["loan", "debt-consolidation"]
 comparisons: ["personal-loans"]
 ---

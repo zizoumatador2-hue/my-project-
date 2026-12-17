@@ -128,3 +128,66 @@ These figures are identical to last week's even though the window moved forward 
 4. **Resolved: last week's image download problem.** `v3b.fal.media` downloads worked this session. The guide from last week (`credit-union-personal-loans`) still has no original image and uses the loans hub photo. Adding one was outside this week's two-image limit.
 5. **Resolved: last week's FTC homepage link.** It now points to the specific article (see above).
 6. **Composio/GSC data state.** Figures use data state "all". Final data can differ slightly.
+
+## 2026-12-17
+
+### Google Search Console (sc-domain:fountainfinances.com)
+
+Window: 2026-11-19 to 2026-12-16 (last 28 days), search type web, data state "all" (includes fresh, not yet final data; Google reports the first incomplete date as 2026-12-15).
+
+**Property totals:** 0 clicks, 15 impressions, CTR 0%, average position 63.3.
+
+**By page** (only pages Search Console returned):
+
+| Page | Clicks | Impressions | Avg. position |
+|---|---|---|---|
+| https://fountainfinances.com/guides/student-loan-repayment-options/ | 0 | 6 | 75.2 |
+| https://fountainfinances.com/ | 0 | 5 | 19.0 |
+| https://fountainfinances.com/high-yield-savings/ | 0 | 4 | 100.8 |
+
+No other page was returned. That means no recorded impressions in the data Google returned, not confirmed non-indexing.
+
+**By query** (only queries Search Console returned; 11 of the 15 impressions are attributed to a query, the rest are anonymized by Google):
+
+| Query | Clicks | Impressions | Avg. position |
+|---|---|---|---|
+| loan repayment | 0 | 3 | 78.7 |
+| student repayment | 0 | 2 | 74 |
+| student loans repayment | 0 | 1 | 67 |
+| a high yield savings account | 0 | 1 | 97 |
+| can anyone open a high yield savings account | 0 | 1 | 100 |
+| fountain loans | 0 | 1 | 50 |
+| hy savings | 0 | 1 | 96 |
+| hysa account | 0 | 1 | 110 |
+
+**By date:** impressions were recorded on 2026-11-26 (1), 11-28 (2), 11-30 (1), 12-10 (2), 12-13 (2), 12-14 (4) and 12-15 (3). Every other day in the window returned 0 impressions in Google's date breakdown. New impressions resumed from 2026-12-10, after none were recorded from 12-03 to 12-09 (last week's observation). The student loan guide is new in the data this week.
+
+### Google AdSense (accounts/pub-8532224804732263/sites/fountainfinances.com)
+
+- State: `GETTING_READY` (unchanged)
+- Auto ads enabled: true
+- Nothing was submitted to AdSense.
+
+### Topic chosen
+
+- **Cluster 9, personal loans for student loans** (personal loans for student loans, 5,000; related variant, 500). New guide: `/guides/personal-loans-for-student-loans/`.
+- Why: of the clusters still "Not targeted", cluster 8 (down payment loans) has similar volume, but cluster 9 is the only one that matches queries already getting impressions: 6 of this week's 15 impressions went to `/guides/student-loan-repayment-options/` for "loan repayment", "student repayment" and "student loans repayment". The new page targets a different intent (paying off student loans with a personal loan) and does not duplicate the repayment guide, whose refinancing section is two bullets and now links to it. Cluster 7 (personal loan terms) has lower volume and is partly covered by the term table in `/guides/fixed-rate-personal-loans/`.
+- Figures and sources: 2026-27 Direct Loan rates (6.52% undergraduate, 8.07% graduate unsubsidized, 9.07% PLUS) from the Department of Education's annual notice (Federal Register 2026-18493) and StudentAid.gov; Fed G.19 11.90% for 24-month bank personal loans (August 2026); CFPB on losing federal benefits when consolidating privately; StudentAid.gov on no prepayment penalty and the consolidation rate rule; IRS Publication 970 on the $2,500 interest deduction and refinanced loans. Arithmetic uses `src/lib/finance.ts` (`loanSummary`). Confirmed through WebSearch; `fsapartners.ed.gov` and `itap1.for.irs.gov` could not be opened directly (DNS blocked by the network policy).
+- Image: fal-ai/flux/schnell, 1 run (1600x896, about 1.43 MP at $0.003 per MP, so about $0.004). The result was clean, with no text or artifacts, so no second run was needed. Cropped to 1600x900 and 800x450 WebP.
+
+### On-page improvements
+
+- `/guides/student-loan-repayment-options/` (6 impressions): added a contextual link from the refinancing section to the new guide and added it to `related`. Checked the worked example ($32,000 at 6% over 10 years: $355.27/month, $10,631.87 interest; $100 extra pays off in 87 months and saves about $3,107) with `finance.ts`; the page's figures are correct. Keywords already include "student loan repayment", so no change there to avoid stuffing.
+- `/student-loans/` (topic): `guides` now lists the new guide (before it listed only 2 guides). Updated date set to 2026-12-17.
+- `/personal-loans/` (topic): added the new guide to `guides`.
+- `/guides/fixed-rate-personal-loans/`: added the new guide to `related`.
+- `/high-yield-savings/`: reviewed. Its queries ("hy savings", "hysa account", "a high yield savings account") are already covered by its keywords and FAQ from last week; no change made.
+
+### Issues for the owner
+
+1. **Search visibility is still very low.** 15 impressions, 0 clicks in 28 days; only 3 of 128 built pages have any impressions. Please check the Search Console Pages (indexing) report for "Discovered/Crawled - currently not indexed". I did not request indexing or resubmit the sitemap.
+2. **High-yield savings rankings slipped.** The `/high-yield-savings/` topic's average position moved from 72.6 last week to 100.8 (4 impressions vs. 11). The sample is tiny, so this may be noise, but keep an eye on it.
+3. **Brand query.** "fountain loans" showed once at position 50. The homepage averages position 19 overall. Nothing to fix on-site, noted for context.
+4. **Missing original image (carried over).** `/guides/credit-union-personal-loans/` still uses the loans hub photo, not an original image. Not fixed this week because of the image limit.
+5. **Network policy.** `fsapartners.ed.gov`, `itap1.for.irs.gov` and `federalreserve.gov` could not be opened directly from this session. Figures were confirmed through search results that quote those pages. Allow those domains if you want direct verification.
+6. **Composio/GSC data state.** Figures use data state "all". Final data can differ slightly.

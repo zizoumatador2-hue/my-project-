@@ -6,9 +6,9 @@ keywords: ["student loans", "student loan options", "student loan repayment", "s
 hub: loans
 order: 3
 summary: "Borrow for education wisely and choose the right way to repay."
-updated: 2026-09-28
+updated: 2026-12-17
 calculators: ["student-loan", "loan"]
-guides: ["student-loan-repayment-options", "what-is-apr"]
+guides: ["student-loan-repayment-options", "personal-loans-for-student-loans", "what-is-apr"]
 faqs:
   - q: "Should I take federal or private student loans first?"
     a: "Federal student loans are generally the better first choice because they have fixed rates set by law and borrower protections such as income-driven repayment, deferment and forgiveness programs that private loans usually do not offer."

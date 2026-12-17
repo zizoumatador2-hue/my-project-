@@ -9,7 +9,7 @@ summary: "Fixed-rate installment loans for consolidation, repairs and big expens
 updated: 2026-12-10
 calculators: ["loan", "debt-consolidation"]
 comparisons: ["personal-loans"]
-guides: ["personal-loan-requirements", "fixed-rate-personal-loans", "credit-union-personal-loans", "personal-loan-vs-credit-card", "what-is-apr", "what-is-debt-consolidation"]
+guides: ["personal-loan-requirements", "fixed-rate-personal-loans", "credit-union-personal-loans", "personal-loans-for-student-loans", "personal-loan-vs-credit-card", "what-is-apr", "what-is-debt-consolidation"]
 faqs:
   - q: "What are personal loans used for?"
     a: "Common uses include consolidating credit card debt, home repairs, medical bills, moving costs and large planned purchases. Most personal loans are unsecured and can be used for most personal purposes."
