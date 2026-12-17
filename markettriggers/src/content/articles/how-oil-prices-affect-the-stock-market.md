@@ -2,6 +2,7 @@
 title: "How Oil Prices Affect the Stock Market"
 description: "How do oil prices affect stocks? Why the answer depends on whether supply or demand moved crude, which sectors win and lose, and what 2020 and 2022 showed."
 publishDate: 2026-12-13
+modifiedDate: 2026-12-17
 category: market-sectors
 series: sector-impact
 primaryKeyword: "how do oil prices affect stocks"
@@ -135,6 +136,7 @@ This article is educational and is not personalized investment advice.
 ## Related reading
 
 - [Cyclical vs. defensive stocks explained](/articles/cyclical-vs-defensive-stocks/)
+- [How a strong dollar affects U.S. stocks](/articles/how-a-strong-dollar-affects-us-stocks/)
 - [How does inflation affect stocks?](/articles/how-does-inflation-affect-stocks/)
 - [The Producer Price Index explained](/articles/producer-price-index-explained/)
 - [What is core CPI?](/articles/what-is-core-cpi/)
