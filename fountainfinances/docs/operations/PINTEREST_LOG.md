@@ -13,3 +13,4 @@ One line per Pin: date | URL | board | pin id
 2026-12-12 | /guides/debt-to-income-ratio/ | 254383147641878103 | 254383078951669105
 2026-12-14 | /calculators/loan/ | 254383147641878103 | 254383078951778311
 2026-12-16 | /calculators/debt-consolidation/ | 254383147641878103 | 254383078951881128
+2026-12-18 | /guides/personal-loans-for-student-loans/ | 254383147641878103 | 254383078951984420
