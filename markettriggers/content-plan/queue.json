@@ -596,7 +596,8 @@
       "category": "market-sectors",
       "series": "sector-impact",
       "image": "notebook-chart",
-      "status": "queued"
+      "status": "published",
+      "publishedOn": "2026-12-19"
     },
     {
       "n": 37,
