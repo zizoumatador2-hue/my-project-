@@ -4,6 +4,12 @@ import { ApiError, post } from '../lib/api';
 import { useSession } from '../lib/session';
 import { Alert, Button, Field, Turnstile } from '../ui/kit';
 
+// In production the server refuses signup/login until Turnstile is configured; say so up front instead of after the form is filled.
+const AUTH_CLOSED_MSG = 'التسجيل والدخول متوقفان مؤقتًا أثناء تفعيل الحماية من الروبوتات. عد بعد قليل.';
+function authUnavailable(config: { environment?: string; turnstileSiteKey?: string | null } | null | undefined) {
+  return !!config && config.environment === 'production' && !config.turnstileSiteKey;
+}
+
 function safeNext(n: string | null) {
   return n && n.startsWith('/') && !n.startsWith('//') ? n : '/';
 }
@@ -16,18 +22,25 @@ export function Login() {
   const [password, setPassword] = useState('');
   const [token, setToken] = useState<string>();
   const [err, setErr] = useState<string | null>(null);
+  const [fields, setFields] = useState<Record<string, string>>({});
   const [busy, setBusy] = useState(false);
+  const authClosed = authUnavailable(config);
 
   async function submit(e: FormEvent) {
     e.preventDefault();
     setErr(null);
+    const local: Record<string, string> = {};
+    if (!/^\S+@\S+\.\S+$/.test(email.trim())) local.email = 'أدخل بريدًا إلكترونيًا صحيحًا.';
+    if (!password) local.password = 'أدخل كلمة المرور.';
+    setFields(local);
+    if (Object.keys(local).length) { setErr('تحقق من الحقول المدخلة.'); return; }
     setBusy(true);
     try {
-      const d = await post('/auth/login', { email, password, turnstileToken: token });
+      const d = await post('/auth/login', { email: email.trim(), password, turnstileToken: token });
       setSession(d);
       nav(safeNext(params.get('next')), { replace: true });
     } catch (e2) {
-      setErr(e2 instanceof ApiError ? e2.message : 'تعذّر تسجيل الدخول.');
+      if (e2 instanceof ApiError) { setErr(e2.message); setFields(e2.fields); } else setErr('تعذّر تسجيل الدخول.');
     } finally {
       setBusy(false);
     }
@@ -40,15 +53,16 @@ export function Login() {
           <h1 style={{ fontSize: '1.6rem' }}>تسجيل الدخول</h1>
           <p className="muted small">مرحبًا بعودتك. جلستك محمية ومشفّرة.</p>
         </div>
+        {authClosed && <Alert kind="warn">{AUTH_CLOSED_MSG}</Alert>}
         {err && <Alert kind="danger">{err}</Alert>}
-        <Field label="البريد الإلكتروني" htmlFor="email">
-          <input id="email" className="input ltr-input" type="email" autoComplete="email" inputMode="email" required value={email} onChange={(e) => setEmail(e.target.value)} />
+        <Field label="البريد الإلكتروني" htmlFor="email" error={fields.email}>
+          <input id="email" className="input ltr-input" type="email" autoComplete="email" inputMode="email" required value={email} onChange={(e) => setEmail(e.target.value)} aria-invalid={!!fields.email} />
         </Field>
-        <Field label="كلمة المرور" htmlFor="password">
-          <input id="password" className="input ltr-input" type="password" autoComplete="current-password" required value={password} onChange={(e) => setPassword(e.target.value)} />
+        <Field label="كلمة المرور" htmlFor="password" error={fields.password}>
+          <input id="password" className="input ltr-input" type="password" autoComplete="current-password" required value={password} onChange={(e) => setPassword(e.target.value)} aria-invalid={!!fields.password} />
         </Field>
         <Turnstile siteKey={config?.turnstileSiteKey ?? null} action="login" onToken={setToken} />
-        <Button type="submit" block loading={busy}>دخول</Button>
+        <Button type="submit" block loading={busy} disabled={authClosed}>دخول</Button>
         <p className="small muted" style={{ textAlign: 'center', margin: 0 }}>ليس لديك حساب؟ <Link to={`/signup${params.get('next') ? `?next=${encodeURIComponent(params.get('next')!)}` : ''}`}>أنشئ حسابًا</Link></p>
       </form>
     </div>
@@ -97,6 +111,7 @@ export function Signup() {
           <p className="muted small">حساب واحد للبيع والشراء. مؤشر ثقتك يُبنى من معاملاتك الفعلية.</p>
         </div>
         {config && !config.flags.signups_enabled && <Alert kind="warn">التسجيل متوقف مؤقتًا.</Alert>}
+        {authUnavailable(config) && <Alert kind="warn">{AUTH_CLOSED_MSG}</Alert>}
         {err && <Alert kind="danger">{err}</Alert>}
         <Field label="الاسم الظاهر" htmlFor="dn" error={fields.displayName} hint="يظهر للطرف الآخر في الصفقات.">
           <input id="dn" className="input" autoComplete="nickname" value={f.displayName} onChange={(e) => set('displayName', e.target.value)} aria-invalid={!!fields.displayName} />
@@ -118,7 +133,7 @@ export function Signup() {
         </label>
         {fields.confirmAdult && <span className="error small">{fields.confirmAdult}</span>}
         <Turnstile siteKey={config?.turnstileSiteKey ?? null} action="signup" onToken={setToken} />
-        <Button type="submit" block loading={busy}>إنشاء الحساب</Button>
+        <Button type="submit" block loading={busy} disabled={authUnavailable(config)}>إنشاء الحساب</Button>
         <p className="small muted" style={{ textAlign: 'center', margin: 0 }}>لديك حساب؟ <Link to="/login">سجّل الدخول</Link></p>
       </form>
     </div>

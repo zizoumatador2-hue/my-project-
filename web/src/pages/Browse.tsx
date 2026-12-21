@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { CATEGORIES, CATEGORY_LABELS, COUNTRIES, LANGUAGES, PLATFORMS, PLATFORM_LABELS } from '../../../shared/domain';
 import { int } from '../lib/format';
 import { Icon } from '../ui/icons';
@@ -123,9 +123,15 @@ export default function Browse() {
         {res.error ? <ErrorState error={res.error} onRetry={res.reload} /> : !res.data || res.loading ? (
           <div className="grid cols-3">{Array.from({ length: 6 }, (_, i) => <ListingCardSkeleton key={i} />)}</div>
         ) : res.data.items.length === 0 ? (
-          <Empty icon={<Icon.Search size={26} />} title="لا توجد نتائج مطابقة" action={activeCount > 0 || params.get('q') ? <Button variant="secondary" onClick={reset}>مسح عوامل التصفية</Button> : undefined}>
-            جرّب توسيع نطاق التصفية.
-          </Empty>
+          activeCount > 0 || params.get('q') || params.get('platform') ? (
+            <Empty icon={<Icon.Search size={26} />} title="لا توجد نتائج مطابقة" action={<Button variant="secondary" onClick={reset}>مسح عوامل التصفية</Button>}>
+              جرّب توسيع نطاق التصفية.
+            </Empty>
+          ) : (
+            <Empty icon={<Icon.Search size={26} />} title="لا توجد إعلانات منشورة بعد" action={<Link to="/sell" className="btn btn-primary">اعرض حسابك للبيع</Link>}>
+              كل إعلان يمر بتحقق من الملكية ومراجعة يدوية قبل ظهوره هنا.
+            </Empty>
+          )
         ) : (
           <>
             <div className="grid cols-3">{res.data.items.map((l) => <ListingCard key={l.id} l={l} />)}</div>
