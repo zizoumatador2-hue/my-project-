@@ -2,6 +2,7 @@
 title: "Growth vs. Value Stocks: How Interest Rates Pick a Winner"
 description: "Growth vs value stocks: why rising rates usually favor value and falling rates favor growth, how index providers sort the two styles, and what 2022 showed."
 publishDate: 2026-12-19
+modifiedDate: 2026-12-23
 category: market-sectors
 series: sector-impact
 primaryKeyword: "growth vs value stocks"
@@ -142,6 +143,7 @@ This article is educational and is not personalized investment advice.
 - [What is the Fed dot plot?](/articles/what-is-the-fed-dot-plot/)
 - [How a strong dollar affects U.S. stocks](/articles/how-a-strong-dollar-affects-us-stocks/)
 - [Market sectors: how the same news hits different stocks](/market-sectors/)
+- [Small caps vs. large caps: what the Russell 2000 signals](/articles/small-caps-vs-large-caps/)
 
 ## Sources
 
