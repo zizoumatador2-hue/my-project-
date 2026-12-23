@@ -2,7 +2,7 @@
 title: "Cyclical vs. Defensive Stocks Explained"
 description: "Cyclical vs defensive stocks: which sectors rise and fall with the economy, why staples and utilities hold up in slowdowns, and what 2022 taught about both."
 publishDate: 2026-12-09
-modifiedDate: 2026-12-13
+modifiedDate: 2026-12-23
 category: market-sectors
 series: sector-impact
 primaryKeyword: "cyclical vs defensive stocks"
@@ -144,6 +144,7 @@ This article is educational and is not personalized investment advice.
 - [Stock market correction vs. bear market](/articles/stock-market-correction-vs-bear-market/)
 - [What is the VIX? The market's fear gauge explained](/articles/what-is-the-vix/)
 - [Market sectors: how the same news hits different stocks](/market-sectors/)
+- [Small caps vs. large caps: what the Russell 2000 signals](/articles/small-caps-vs-large-caps/)
 
 ## Sources
 
