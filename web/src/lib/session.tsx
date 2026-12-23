@@ -4,7 +4,7 @@ import { get, post, setCsrf } from './api';
 
 export interface Me { id: string; email: string; display_name: string; role: Role }
 export interface PublicConfig {
-  turnstileSiteKey: string | null; paymentProvider: 'stripe' | 'sandbox'; environment: string;
+  turnstileSiteKey: string | null; googleLogin?: boolean; paymentProvider: 'stripe' | 'sandbox'; environment: string;
   flags: Settings['flags']; escrow: Settings['escrow']; commission: Settings['commission']; withdrawal: { min_cents: number };
   payments: { usd_to_dzd: number; manual_payment_hours: number; methods: Array<'card' | 'edahabia' | 'cib' | 'baridimob'> };
 }

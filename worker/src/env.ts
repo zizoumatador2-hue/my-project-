@@ -20,6 +20,10 @@ export interface Env {
   TURNSTILE_SECRET_KEY?: string;
   TURNSTILE_SITE_KEY?: string;
   BOOTSTRAP_ADMIN_EMAIL?: string;
+  /** OAuth client ID for "Sign in with Google" (public, may be a plain var). */
+  GOOGLE_CLIENT_ID?: string;
+  /** OAuth client secret — secret, set with `wrangler secret put` or the Cloudflare dashboard. */
+  GOOGLE_CLIENT_SECRET?: string;
 }
 
 export type VerifyMessage =

@@ -12,6 +12,7 @@ import admin from './routes/admin';
 import auth from './routes/auth';
 import chat from './routes/chat';
 import deals, { cancelUnpaid } from './routes/deals';
+import google from './routes/google';
 import disputes from './routes/disputes';
 import listings from './routes/listings';
 import users from './routes/users';
@@ -41,6 +42,7 @@ app.use('*', async (c, next) => {
 
 app.get('/health', (c) => c.json({ ok: true, env: c.env.ENVIRONMENT, time: now() }));
 app.route('/', auth);
+app.route('/', google);
 app.route('/', listings);
 app.route('/', deals);
 app.route('/', chat);

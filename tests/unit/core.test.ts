@@ -125,3 +125,58 @@ describe('algerian payments', async () => {
     expect(normalizeRip('12345')).toBeNull();
   });
 });
+
+// ---------- Sign in with Google ----------
+import { authorizationUrl, decodeJwtPayload, displayNameFrom, openState, safeNext, sealState, validateIdToken, type OAuthState } from '../../worker/src/lib/google';
+import { b64url } from '../../worker/src/lib/crypto';
+
+describe('google oauth', () => {
+  const secret = 'test-session-secret-0123456789';
+  const st: OAuthState = { state: 's1', nonce: 'n1', verifier: 'v'.repeat(64), redirectUri: 'http://localhost:8787/api/auth/google/callback', next: '/deals', mode: 'login', consent: false, uid: null, exp: Date.now() + 60_000 };
+  const base = { iss: 'https://accounts.google.com', aud: 'cid', sub: '1234', email: 'A@Example.com', email_verified: true, nonce: 'n1', exp: Math.floor(Date.now() / 1000) + 600, iat: Math.floor(Date.now() / 1000), name: 'Amina K', picture: 'https://lh3.googleusercontent.com/a/x' };
+
+  it('round-trips a sealed state and rejects tampering or expiry', async () => {
+    const sealed = await sealState(secret, st);
+    expect(await openState(secret, sealed)).toEqual(st);
+    expect(await openState('other-secret', sealed)).toBeNull();
+    const [p, sig] = sealed.split('.');
+    const forged = b64url(new TextEncoder().encode(JSON.stringify({ ...st, uid: 'usr_attacker' })));
+    expect(await openState(secret, `${forged}.${sig}`)).toBeNull();
+    expect(await openState(secret, `${p}.${sig}`, st.exp + 1)).toBeNull();
+    expect(await openState(secret, undefined)).toBeNull();
+  });
+
+  it('builds a PKCE authorization URL with minimal scopes', async () => {
+    const u = new URL(await authorizationUrl({ GOOGLE_CLIENT_ID: 'cid' } as never, st));
+    expect(u.origin + u.pathname).toBe('https://accounts.google.com/o/oauth2/v2/auth');
+    expect(u.searchParams.get('scope')).toBe('openid email profile');
+    expect(u.searchParams.get('code_challenge_method')).toBe('S256');
+    expect(u.searchParams.get('code_challenge')).toMatch(/^[A-Za-z0-9_-]{43}$/);
+    expect(u.searchParams.get('state')).toBe('s1');
+    expect(u.searchParams.get('nonce')).toBe('n1');
+    expect(u.searchParams.get('redirect_uri')).toBe(st.redirectUri);
+  });
+
+  it('validates ID token claims', () => {
+    const ok = validateIdToken(base, 'cid', 'n1');
+    expect(ok).toMatchObject({ sub: '1234', email: 'a@example.com', picture: base.picture });
+    expect(validateIdToken({ ...base, iss: 'https://evil.example' }, 'cid', 'n1')).toBeNull();
+    expect(validateIdToken({ ...base, aud: 'other' }, 'cid', 'n1')).toBeNull();
+    expect(validateIdToken({ ...base, nonce: 'replayed' }, 'cid', 'n1')).toBeNull();
+    expect(validateIdToken({ ...base, exp: Math.floor(Date.now() / 1000) - 3600 }, 'cid', 'n1')).toBeNull();
+    expect(validateIdToken({ ...base, email_verified: false }, 'cid', 'n1')).toBe('email_unverified');
+    expect(validateIdToken(null, 'cid', 'n1')).toBeNull();
+  });
+
+  it('decodes a JWT payload and derives safe display names and redirects', () => {
+    const jwt = `x.${b64url(new TextEncoder().encode(JSON.stringify(base)))}.y`;
+    expect(decodeJwtPayload(jwt)?.sub).toBe('1234');
+    expect(decodeJwtPayload('nope')).toBeNull();
+    expect(displayNameFrom({ sub: '1', email: 'zz@x.com', email_verified: true, name: '<b>Long ' + 'n'.repeat(60) })).toHaveLength(40);
+    expect(displayNameFrom({ sub: '1', email: 'z@x.com', email_verified: true })).toMatch(/z/);
+    expect(safeNext('//evil.example')).toBe('/');
+    expect(safeNext('https://evil.example')).toBe('/');
+    expect(safeNext('/\\evil.example')).toBe('/');
+    expect(safeNext('/deals?x=1')).toBe('/deals?x=1');
+  });
+});
