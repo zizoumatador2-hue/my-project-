@@ -55,6 +55,8 @@ crons = ["*/10 * * * *"]
 ENVIRONMENT = "production"
 PAYMENT_PROVIDER = "stripe"
 APP_URL = "https://trusttransfer.workers.dev"
+# Public OAuth client ID ("Sign in with Google", Google Cloud project trusttransfer-518711). Not a secret.
+GOOGLE_CLIENT_ID = "987748090844-dpltuq4q33k7fifpck647h0s9d1udjf6.apps.googleusercontent.com"
 # Secrets (set with `wrangler secret put`, never committed):
 # SESSION_SECRET, DATA_ENCRYPTION_KEY, STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET,
-# TURNSTILE_SECRET_KEY, TURNSTILE_SITE_KEY, BOOTSTRAP_ADMIN_EMAIL
+# TURNSTILE_SECRET_KEY, TURNSTILE_SITE_KEY, BOOTSTRAP_ADMIN_EMAIL, GOOGLE_CLIENT_SECRET

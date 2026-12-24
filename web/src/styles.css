@@ -385,3 +385,12 @@ a.metric-card:hover { text-decoration: none; border-color: var(--line-strong); }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
 @media (max-width: 959px) { .hide-mobile { display: none; } }
+
+/* ---------- Sign in with Google (Google branding: white button, G mark, Roboto-ish label) ---------- */
+.btn-google { display: flex; align-items: center; justify-content: center; gap: 10px; inline-size: 100%; min-block-size: 46px; padding: 10px 16px; border-radius: var(--r, 10px); border: 1px solid #dadce0; background: #fff; color: #1f1f1f; font-weight: 600; text-decoration: none; cursor: pointer; transition: background .15s, box-shadow .15s; }
+.btn-google:hover { background: #f8f9fa; box-shadow: 0 1px 3px rgba(60,64,67,.25); text-decoration: none; }
+.btn-google:focus-visible { outline: 3px solid #4285f4; outline-offset: 2px; }
+.btn-google[aria-disabled="true"] { opacity: .55; cursor: not-allowed; pointer-events: none; }
+.btn-google svg { inline-size: 20px; block-size: 20px; flex: none; }
+.or-divider { display: flex; align-items: center; gap: 10px; color: var(--muted, #6b7280); font-size: .85rem; }
+.or-divider::before, .or-divider::after { content: ""; flex: 1; block-size: 1px; background: var(--line); }

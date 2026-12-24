@@ -3,6 +3,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { ApiError, post } from '../lib/api';
 import { useSession } from '../lib/session';
 import { Alert, Button, Field, Turnstile } from '../ui/kit';
+import { GOOGLE_ERRORS, GoogleButton } from '../ui/GoogleButton';
 
 // In production the server refuses signup/login until Turnstile is configured; say so up front instead of after the form is filled.
 const AUTH_CLOSED_MSG = 'التسجيل والدخول متوقفان مؤقتًا أثناء تفعيل الحماية من الروبوتات. عد بعد قليل.';
@@ -25,6 +26,7 @@ export function Login() {
   const [fields, setFields] = useState<Record<string, string>>({});
   const [busy, setBusy] = useState(false);
   const authClosed = authUnavailable(config);
+  const googleErr = params.get('google_error');
 
   async function submit(e: FormEvent) {
     e.preventDefault();
@@ -53,7 +55,14 @@ export function Login() {
           <h1 style={{ fontSize: '1.6rem' }}>تسجيل الدخول</h1>
           <p className="muted small">مرحبًا بعودتك. جلستك محمية ومشفّرة.</p>
         </div>
-        {authClosed && <Alert kind="warn">{AUTH_CLOSED_MSG}</Alert>}
+        {googleErr && <Alert kind="danger">{GOOGLE_ERRORS[googleErr] ?? GOOGLE_ERRORS.provider_error}</Alert>}
+        {config?.googleLogin && (
+          <>
+            <GoogleButton mode="login" next={params.get('next')} label="المتابعة بحساب Google" />
+            <div className="or-divider" role="separator">أو بالبريد الإلكتروني</div>
+          </>
+        )}
+        {authClosed && <Alert kind="warn">{config?.googleLogin ? 'الدخول بكلمة المرور متوقف مؤقتًا أثناء تفعيل الحماية من الروبوتات. يمكنك الدخول بـ Google الآن.' : AUTH_CLOSED_MSG}</Alert>}
         {err && <Alert kind="danger">{err}</Alert>}
         <Field label="البريد الإلكتروني" htmlFor="email" error={fields.email}>
           <input id="email" className="input ltr-input" type="email" autoComplete="email" inputMode="email" required value={email} onChange={(e) => setEmail(e.target.value)} aria-invalid={!!fields.email} />
@@ -79,6 +88,8 @@ export function Signup() {
   const [fields, setFields] = useState<Record<string, string>>({});
   const [busy, setBusy] = useState(false);
   const set = (k: keyof typeof f, v: string | boolean) => setF((x) => ({ ...x, [k]: v }));
+  const googleErr = params.get('google_error');
+  const signupsOff = !!config && !config.flags.signups_enabled;
 
   async function submit(e: FormEvent) {
     e.preventDefault();
@@ -111,7 +122,8 @@ export function Signup() {
           <p className="muted small">حساب واحد للبيع والشراء. مؤشر ثقتك يُبنى من معاملاتك الفعلية.</p>
         </div>
         {config && !config.flags.signups_enabled && <Alert kind="warn">التسجيل متوقف مؤقتًا.</Alert>}
-        {authUnavailable(config) && <Alert kind="warn">{AUTH_CLOSED_MSG}</Alert>}
+        {authUnavailable(config) && <Alert kind="warn">{config?.googleLogin ? 'التسجيل بكلمة المرور متوقف مؤقتًا أثناء تفعيل الحماية من الروبوتات. يمكنك التسجيل بـ Google الآن (وافق على الشروط بالأسفل أولًا).' : AUTH_CLOSED_MSG}</Alert>}
+        {googleErr && <Alert kind="danger">{GOOGLE_ERRORS[googleErr] ?? GOOGLE_ERRORS.provider_error}</Alert>}
         {err && <Alert kind="danger">{err}</Alert>}
         <Field label="الاسم الظاهر" htmlFor="dn" error={fields.displayName} hint="يظهر للطرف الآخر في الصفقات.">
           <input id="dn" className="input" autoComplete="nickname" value={f.displayName} onChange={(e) => set('displayName', e.target.value)} aria-invalid={!!fields.displayName} />
@@ -134,6 +146,13 @@ export function Signup() {
         {fields.confirmAdult && <span className="error small">{fields.confirmAdult}</span>}
         <Turnstile siteKey={config?.turnstileSiteKey ?? null} action="signup" onToken={setToken} />
         <Button type="submit" block loading={busy} disabled={authUnavailable(config)}>إنشاء الحساب</Button>
+        {config?.googleLogin && (
+          <>
+            <div className="or-divider" role="separator">أو</div>
+            <GoogleButton mode="signup" next={params.get('next')} consent={f.acceptTerms && f.confirmAdult} disabled={signupsOff || !(f.acceptTerms && f.confirmAdult)} label="التسجيل بحساب Google" />
+            {!(f.acceptTerms && f.confirmAdult) && <p className="small muted" style={{ margin: 0, textAlign: 'center' }}>وافق على الشروط وأكّد عمرك أعلاه لتفعيل زر Google.</p>}
+          </>
+        )}
         <p className="small muted" style={{ textAlign: 'center', margin: 0 }}>لديك حساب؟ <Link to="/login">سجّل الدخول</Link></p>
       </form>
     </div>

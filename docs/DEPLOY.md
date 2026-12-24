@@ -71,3 +71,17 @@ npx playwright test              # browser E2E, mobile + desktop
 Local dev uses `PAYMENT_PROVIDER=sandbox`: a stand-in checkout page that emits **signed Stripe-format webhooks**
 through the exact production verification path. Turnstile is skipped only when no secret is configured *and*
 `ENVIRONMENT` is not `production`.
+
+## Sign in with Google
+
+- Google Cloud project: `trusttransfer-518711`, OAuth client "TrustTransfer Website" (Web application).
+- Authorized JavaScript origins: `https://trusttransfer.zizoumatador2.workers.dev`, `http://localhost:8787`.
+- Authorized redirect URIs: `https://trusttransfer.zizoumatador2.workers.dev/api/auth/google/callback`,
+  `http://localhost:8787/api/auth/google/callback`.
+- `GOOGLE_CLIENT_ID` is a plain var in `wrangler.toml`. `GOOGLE_CLIENT_SECRET` is a Worker secret: add it in the
+  Cloudflare dashboard (Workers → trusttransfer → Settings → Variables and Secrets, type *Secret*) or as the repository
+  secret of the same name, which the Deploy workflow syncs. Never commit it.
+- Without the secret the Google button stays hidden and nothing else changes.
+- Scopes: `openid email profile` only. The consent screen stays in *Testing* (listed test users only) until it is
+  published from Google Auth Platform → Audience.
+- Rollback: revert the PR that added it; optionally `DROP TABLE user_identities;`.

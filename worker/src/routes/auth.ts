@@ -8,6 +8,7 @@ import { createSession, destroySession, requireUser } from '../lib/auth';
 import { hashPassword, verifyPassword } from '../lib/crypto';
 import { rateLimit } from '../lib/ratelimit';
 import { getSettings } from '../lib/settings';
+import { googleConfigured } from '../lib/google';
 import { verifyTurnstile } from '../lib/turnstile';
 import { body, cleanText } from '../lib/validate';
 import { clientIp, HttpError, newId, now } from '../lib/util';
@@ -22,6 +23,7 @@ r.get('/config', async (c) => {
   const s = await getSettings(c.env);
   return c.json({
     turnstileSiteKey: c.env.TURNSTILE_SITE_KEY || null,
+    googleLogin: googleConfigured(c.env),
     paymentProvider: c.env.PAYMENT_PROVIDER,
     environment: c.env.ENVIRONMENT,
     flags: s.flags,

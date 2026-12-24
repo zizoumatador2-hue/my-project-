@@ -8,3 +8,7 @@ DATA_ENCRYPTION_KEY=REPLACE_WITH_BASE64_32_BYTES
 # Sandbox provider signs its simulated webhooks with this, exercising the same verification path as Stripe.
 STRIPE_WEBHOOK_SECRET=whsec_dev_local_only
 BOOTSTRAP_ADMIN_EMAIL=admin@trusttransfer.test
+# "Sign in with Google" (local). Placeholders make the button and redirect testable; for a real local login put your own
+# OAuth client here (redirect URI http://localhost:8787/api/auth/google/callback). Never commit a real secret.
+GOOGLE_CLIENT_ID=local-placeholder.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=local-placeholder-not-a-secret
