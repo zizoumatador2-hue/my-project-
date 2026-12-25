@@ -2,7 +2,7 @@
 title: "Yield Curve Inversion: What It Means for Stocks"
 description: "Yield curve inversion explained: why short Treasury yields can rise above long ones, how the 2s10s spread signals recession risk, and what it means for stocks."
 publishDate: 2026-11-15
-modifiedDate: 2026-11-17
+modifiedDate: 2026-12-25
 category: economic-indicators
 series: investor-guide
 primaryKeyword: "yield curve inversion explained"
@@ -151,6 +151,7 @@ This article is educational and is not personalized investment advice.
 
 - [What is the 10-year Treasury yield and why does it matter?](/articles/what-is-the-10-year-treasury-yield/)
 - [How interest rates affect stock valuations](/articles/how-interest-rates-affect-stock-valuations/)
+- [How interest rates affect bank stocks](/articles/how-interest-rates-affect-bank-stocks/)
 - [What happens to stocks when the Fed cuts rates?](/articles/what-happens-to-stocks-when-the-fed-cuts-rates/)
 - [FOMC meeting explained: what to watch, hour by hour](/articles/fomc-meeting-day-what-to-watch/)
 - [What is GDP and why does it matter to investors?](/articles/what-is-gdp-and-why-it-matters/)
