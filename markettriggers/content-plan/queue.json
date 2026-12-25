@@ -630,7 +630,8 @@
       "category": "market-sectors",
       "series": "sector-impact",
       "image": "washington-columns",
-      "status": "queued"
+      "status": "published",
+      "publishedOn": "2026-12-25"
     },
     {
       "n": 39,
