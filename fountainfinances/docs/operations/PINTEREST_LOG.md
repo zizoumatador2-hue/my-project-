@@ -15,3 +15,4 @@ One line per Pin: date | URL | board | pin id
 2026-12-16 | /calculators/debt-consolidation/ | 254383147641878103 | 254383078951881128
 2026-12-18 | /guides/personal-loans-for-student-loans/ | 254383147641878103 | 254383078951984420
 2026-12-24 | /guides/what-is-a-balance-transfer/ | 254383147641878102 | 254383078952295611
+2026-12-26 | /guides/how-credit-card-interest-works/ | 254383147641878102 | 254383078952392811
