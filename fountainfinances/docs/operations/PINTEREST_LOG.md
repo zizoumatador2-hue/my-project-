@@ -1,0 +1,18 @@
+# Pinterest log
+
+One line per Pin: date | URL | board | pin id
+
+2026-11-27 | /guides/personal-loan-requirements/ | 254383147641878103 | (not recorded)
+2026-11-28 | /guides/what-is-debt-consolidation/ | 254383147641878103 | 254383078950681802
+2026-11-30 | /guides/personal-loan-vs-credit-card/ | 254383147641878103 | 254383078950822047
+2026-12-02 | /best/personal-loans/ | 254383147641878103 | 254383078950954797
+2026-12-04 | /guides/credit-union-personal-loans/ | 254383147641878103 | 254383078951096909
+2026-12-06 | /guides/how-to-pay-off-credit-card-debt/ | 254383147641878103 | 254383078951251830
+2026-12-08 | /guides/debt-payoff-strategies/ | 254383147641878103 | 254383078951411298
+2026-12-10 | /guides/fixed-rate-personal-loans/ | 254383147641878103 | 254383078951550445
+2026-12-12 | /guides/debt-to-income-ratio/ | 254383147641878103 | 254383078951669105
+2026-12-14 | /calculators/loan/ | 254383147641878103 | 254383078951778311
+2026-12-16 | /calculators/debt-consolidation/ | 254383147641878103 | 254383078951881128
+2026-12-18 | /guides/personal-loans-for-student-loans/ | 254383147641878103 | 254383078951984420
+2026-12-24 | /guides/what-is-a-balance-transfer/ | 254383147641878102 | 254383078952295611
+2026-12-26 | /guides/how-credit-card-interest-works/ | 254383147641878102 | 254383078952392811
