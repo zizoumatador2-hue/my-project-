@@ -2,6 +2,7 @@
 title: "How Interest Rates Affect Bank Stocks"
 description: "How do interest rates affect bank stocks? Net interest margin, deposit costs, the yield curve and bond losses explained, with FDIC data and the 2023 SVB lesson."
 publishDate: 2026-12-25
+modifiedDate: 2026-12-27
 category: market-sectors
 series: sector-impact
 primaryKeyword: "how do interest rates affect bank stocks"
@@ -137,6 +138,7 @@ This article is educational and is not personalized investment advice.
 - [How interest rates affect stock valuations](/articles/how-interest-rates-affect-stock-valuations/)
 - [What happens to stocks when the Fed cuts rates](/articles/what-happens-to-stocks-when-the-fed-cuts-rates/)
 - [Small caps vs. large caps: what the Russell 2000 signals](/articles/small-caps-vs-large-caps/)
+- [Why REITs fall when interest rates rise](/articles/why-reits-fall-when-rates-rise/)
 - [Market sectors: how the same news hits different stocks](/market-sectors/)
 
 ## Sources

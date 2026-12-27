@@ -2,7 +2,7 @@
 title: "Which Sectors Do Best When Interest Rates Fall?"
 description: "The best sectors when interest rates fall are usually utilities, real estate and small caps, but only if the economy holds up. Here's why, with 2024 data."
 publishDate: 2026-12-11
-modifiedDate: 2026-12-25
+modifiedDate: 2026-12-27
 category: market-sectors
 series: sector-impact
 primaryKeyword: "best sectors when interest rates fall"
@@ -146,6 +146,7 @@ This article is educational and is not personalized investment advice.
 - [What is the 10-year Treasury yield?](/articles/what-is-the-10-year-treasury-yield/)
 - [Yield curve inversion explained](/articles/yield-curve-inversion-explained/)
 - [How interest rates affect bank stocks](/articles/how-interest-rates-affect-bank-stocks/)
+- [Why REITs fall when interest rates rise](/articles/why-reits-fall-when-rates-rise/)
 - [What is the Fed dot plot?](/articles/what-is-the-fed-dot-plot/)
 - [FOMC meeting day: what to watch](/articles/fomc-meeting-day-what-to-watch/)
 - [Market sectors: how the same news hits different stocks](/market-sectors/)
