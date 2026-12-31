@@ -15,7 +15,7 @@ Source: the owner's Google Keyword Planner export (United States, October 2026, 
 | 5 | Calculator intents | personal loan payment calculator (5,000); personal loan interest rate calculator (5,000); loan calculator monthly payment (5,000, low) | /calculators/loan/ | Targeted |
 | 6 | Credit union personal loans | credit union personal loans (50,000, medium); credit union personal loan rates (5,000) | [/guides/credit-union-personal-loans/](/guides/credit-union-personal-loans/) | Targeted 2026-12-03 |
 | 7 | Personal loan terms and costs | personal loan terms (500, low); personal loans 7 years (500) | none | Not targeted |
-| 8 | Personal loan for a house down payment | personal loan for down payment variants (500s); down payment loans (5,000, low) | none | Not targeted; use HUD sources |
+| 8 | Personal loan for a house down payment | personal loan for down payment variants (500s); down payment loans (5,000, low) | [/guides/personal-loan-for-down-payment/](/guides/personal-loan-for-down-payment/) | Targeted 2026-12-31 (HUD, CFPB, Fed G.19, IRS, Fannie Mae sources) |
 | 9 | Personal loans for student loans | personal loans for student loans (5,000); related variant (500) | [/guides/personal-loans-for-student-loans/](/guides/personal-loans-for-student-loans/) | Targeted 2026-12-17 (StudentAid.gov, CFPB, Fed G.19, IRS sources) |
 
 ## Rules

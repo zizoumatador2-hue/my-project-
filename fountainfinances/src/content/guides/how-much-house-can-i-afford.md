@@ -33,7 +33,7 @@ sources:
   - title: "Primary Mortgage Market Survey"
     publisher: "Freddie Mac"
     url: "https://www.freddiemac.com/pmms"
-related: ["debt-to-income-ratio", "how-to-remove-pmi", "how-mortgage-payments-work", "first-time-home-buyer-guide", "how-to-build-a-budget"]
+related: ["debt-to-income-ratio", "personal-loan-for-down-payment", "how-to-remove-pmi", "how-mortgage-payments-work", "first-time-home-buyer-guide", "how-to-build-a-budget"]
 calculators: ["home-affordability", "mortgage"]
 ---
 

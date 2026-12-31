@@ -6,7 +6,7 @@ keywords: ["first time home buyer guide", "first time home buyer", "how to buy y
 hub: mortgage
 topics: ["first-time-home-buyers", "mortgage-basics", "mortgage-rates"]
 published: 2026-09-14
-updated: 2026-11-15
+updated: 2026-12-31
 author: editorial-team
 quickAnswer: "To buy your first home: check your credit, set a budget, save for a down payment plus closing costs, explore first-time buyer programs, get preapproved, find an agent and a home, make an offer, compare Loan Estimates, complete the inspection and appraisal, and review your Closing Disclosure before signing."
 takeaways:
@@ -62,7 +62,7 @@ howTo:
       text: "Inspect the home, let the lender appraise it and respond quickly to documentation requests."
     - name: "Review the Closing Disclosure and close"
       text: "Compare the Closing Disclosure with your Loan Estimate, do a final walk-through and sign."
-related: ["mortgage-closing-costs", "how-to-remove-pmi", "how-much-house-can-i-afford", "how-mortgage-payments-work", "how-to-improve-credit-score"]
+related: ["mortgage-closing-costs", "personal-loan-for-down-payment", "how-to-remove-pmi", "how-much-house-can-i-afford", "how-mortgage-payments-work", "how-to-improve-credit-score"]
 calculators: ["home-affordability", "mortgage"]
 ---
 
@@ -119,7 +119,7 @@ Down payment depends on the loan, while closing costs are a separate bill. This 
 
 The low-down-payment options cut the upfront cash by about $48,000 to $49,500, but they come with mortgage insurance: private mortgage insurance (PMI) on the conventional loan, and an upfront plus annual mortgage insurance premium on the FHA loan. Seller credits or assistance programs can reduce cash to close. Add inspection, moving costs and a post-closing reserve on top. Our guide to [mortgage closing costs](/guides/mortgage-closing-costs/) explains each fee.
 
-Keep these savings in an insured account such as a [high-yield savings account](/guides/what-is-a-high-yield-savings-account/). Lenders will want to see where your down payment came from, so avoid unexplained large deposits in the months before applying.
+Keep these savings in an insured account such as a [high-yield savings account](/guides/what-is-a-high-yield-savings-account/). Lenders will want to see where your down payment came from, so avoid unexplained large deposits in the months before applying. Borrowed money is a separate problem: our guide to using a [personal loan for a down payment](/guides/personal-loan-for-down-payment/) explains why FHA and Fannie Mae rules exclude unsecured loans.
 
 ## Step 4: Understand your loan options
 

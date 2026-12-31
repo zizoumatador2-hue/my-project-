@@ -6,9 +6,9 @@ keywords: ["first time home buyer", "first time home buyer guide", "first time h
 hub: mortgage
 order: 3
 summary: "Everything to prepare before buying your first home."
-updated: 2026-09-28
+updated: 2026-12-31
 calculators: ["home-affordability", "mortgage"]
-guides: ["first-time-home-buyer-guide", "how-much-house-can-i-afford", "how-mortgage-payments-work"]
+guides: ["first-time-home-buyer-guide", "how-much-house-can-i-afford", "personal-loan-for-down-payment", "mortgage-closing-costs", "how-mortgage-payments-work"]
 faqs:
   - q: "Who counts as a first-time home buyer?"
     a: "Many programs define a first-time buyer as someone who has not owned a principal residence in the past three years, so previous owners may still qualify. Definitions vary by program."
@@ -37,7 +37,7 @@ Buying your first home goes more smoothly when your finances are prepared months
 
 ## First-time home buyer programs
 
-Your **state housing finance agency** is often the best starting point for down payment and closing cost assistance, below-market-rate mortgages and homebuyer education. The CFPB’s [housing counselor search](https://www.consumerfinance.gov/find-a-housing-counselor/) lists HUD-approved agencies that provide free or low-cost guidance.
+Your **state housing finance agency** is often the best starting point for down payment and closing cost assistance, below-market-rate mortgages and homebuyer education. The CFPB’s [housing counselor search](https://www.consumerfinance.gov/find-a-housing-counselor/) lists HUD-approved agencies that provide free or low-cost guidance. If you are thinking about borrowing the money instead, read why a [personal loan for a down payment](/guides/personal-loan-for-down-payment/) is usually not accepted.
 
 ## Next steps
 

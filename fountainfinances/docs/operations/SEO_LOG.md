@@ -191,3 +191,93 @@ No other page was returned. That means no recorded impressions in the data Googl
 4. **Missing original image (carried over).** `/guides/credit-union-personal-loans/` still uses the loans hub photo, not an original image. Not fixed this week because of the image limit.
 5. **Network policy.** `fsapartners.ed.gov`, `itap1.for.irs.gov` and `federalreserve.gov` could not be opened directly from this session. Figures were confirmed through search results that quote those pages. Allow those domains if you want direct verification.
 6. **Composio/GSC data state.** Figures use data state "all". Final data can differ slightly.
+
+## 2026-12-31
+
+No weekly article entry or commit exists for 2026-12-24 on this branch (see issue 2).
+
+### Google Search Console (sc-domain:fountainfinances.com)
+
+Window: 2026-12-03 to 2026-12-30 (last 28 days), search type web, data state "all" (Google reports the first incomplete date as 2026-12-30).
+
+**Property totals:** 0 clicks, 16 impressions, CTR 0%, average position 63.3.
+
+**By page** (only pages Search Console returned; page rows add up to more than the property total because Google counts them per page):
+
+| Page | Clicks | Impressions | Avg. position |
+|---|---|---|---|
+| /guides/student-loan-repayment-options/ | 0 | 9 | 69.7 |
+| / | 0 | 4 | 20.8 |
+| /high-yield-savings/ | 0 | 4 | 77.8 |
+| /best/ | 0 | 2 | 4.5 |
+| /guides/ | 0 | 2 | 5.5 |
+| /online-banks/ | 0 | 2 | 6.5 |
+| /banking-fees/ | 0 | 1 | 6 |
+| /calculators/credit-card-payoff/ | 0 | 1 | 9 |
+| /cds/ | 0 | 1 | 4 |
+| /guides/how-to-avoid-overdraft-fees/ | 0 | 1 | 10 |
+| /guides/how-to-remove-pmi/ | 0 | 1 | 10 |
+| /guides/sinking-funds/ | 0 | 1 | 7 |
+
+12 pages were returned, up from 3 in the last report.
+
+**By query** (11 of the 16 impressions are attributed to a query, the rest are anonymized by Google):
+
+| Query | Clicks | Impressions | Avg. position |
+|---|---|---|---|
+| loan repayment | 0 | 3 | 78.7 |
+| student repayment | 0 | 2 | 74 |
+| student loans repayment | 0 | 1 | 67 |
+| payment options for student loans | 0 | 1 | 96 |
+| a high yield savings account | 0 | 1 | 97 |
+| hy savings | 0 | 1 | 96 |
+| hysa account | 0 | 1 | 110 |
+| fountain loans | 0 | 1 | 50 |
+
+**Sitemap (read only):** last submitted and downloaded by Google 2026-12-26, 0 errors, 0 warnings, 123 URLs submitted. The API's "indexed" field reads 0, which Google no longer fills in reliably.
+
+**URL inspection (read only, 8 URLs):**
+
+| URL | Google's status |
+|---|---|
+| / | Submitted and indexed (last crawl 2026-12-14) |
+| /guides/student-loan-repayment-options/ | Submitted and indexed (last crawl 2026-12-27) |
+| /personal-loans/ | Discovered - currently not indexed |
+| /guides/personal-loan-requirements/ | Discovered - currently not indexed |
+| /guides/credit-union-personal-loans/ | Discovered - currently not indexed |
+| /guides/personal-loans-for-student-loans/ | Discovered - currently not indexed |
+| /guides/first-time-home-buyer-guide/ | Discovered - currently not indexed |
+| /guides/fixed-rate-personal-loans/ | URL is unknown to Google |
+
+### Google AdSense (accounts/pub-8532224804732263/sites/fountainfinances.com)
+
+- State: `GETTING_READY` (unchanged)
+- Auto ads enabled: true
+- Nothing was submitted to AdSense.
+
+### Topic chosen
+
+- **Cluster 8, personal loan for a house down payment** (down payment loans, 5,000; personal loan for down payment variants, 500s). New guide: `/guides/personal-loan-for-down-payment/`.
+- Why: it has the highest volume of the two clusters still marked "Not targeted" (cluster 7 is 500 plus 500 and is partly covered by the term tables in `/guides/fixed-rate-personal-loans/`). No existing page covers borrowing a down payment. This week's Search Console queries belong to student loans and high-yield savings, both already targeted, so they were used for on-page work.
+- Sources: HUD handbooks 4000.1 and 4155.1, HUD's FHA FAQ, CFPB, Fed G.19 (11.90%, August 2026, still the latest quarterly value found), IRS (plan loans, Topic 557), 18 U.S.C. 1014. Fannie Mae's Selling Guide is used for one rule, with no figure. The 7% mortgage rate, 8% plan loan rate, $450 of taxes and insurance and the buyer's income are labeled in the text as assumptions.
+- Verification limit: all sources were confirmed through WebSearch, not by opening the pages (network policy). The unsecured-loan wording was seen in HUD's older 4155.1 handbook and in a third-party copy of 4000.1. The search did not return that passage from the current 4000.1 PDF itself.
+- Arithmetic uses `src/lib/finance.ts` (`loanSummary`, `principalFromPayment`, `monthsToGoal`).
+- Image: fal-ai/flux/schnell, 2 runs at 1600x896 (about 1.43 MP each at the $0.003 per MP rate logged earlier, so roughly $0.009 in total). The first had malformed keys and was discarded. The second is used.
+
+### On-page improvements
+
+- `/guides/student-loan-repayment-options/` (9 impressions): added "payment options for student loans" (a query at position 96) to the keywords in place of the vaguer "student loan options", and used the phrase once in the intro.
+- `/guides/first-time-home-buyer-guide/`: contextual link to the new guide where it discusses the source of the down payment, plus `related`.
+- `/guides/how-much-house-can-i-afford/`: added the new guide to `related`.
+- `/first-time-home-buyers/` (topic): contextual link, and `guides` now also lists the new guide and mortgage-closing-costs.
+- `/personal-loans/` (topic): added the new guide to `guides`.
+
+### Issues for the owner
+
+1. **The personal loan pages are not indexed.** Google knows most of them but has not crawled them, and `/guides/fixed-rate-personal-loans/` is unknown to it (table above). New articles in this cluster cannot get search traffic until that changes. Suggested: use Request Indexing in the Search Console UI for `/personal-loans/`, `/guides/personal-loan-requirements/` and `/guides/fixed-rate-personal-loans/`, and work on earning genuine links to the site. I did not request indexing or resubmit the sitemap.
+2. **No article on 2026-12-24.** The branch has no weekly article commit for that Thursday. The cause is not visible from the repository.
+3. **Sitemap count differs.** Google reports 123 submitted URLs. The build from this branch had 119 before this article. The live sitemap could not be opened from this session, so the difference is unexplained.
+4. **Unfamiliar referring pages.** Google lists `uplinke-seo-enhancement.za.com` and `jobsapp.info` as pages that refer to the homepage. They look like link spam. No action was taken.
+5. **HUD wording to double-check.** Please confirm the unsecured borrowed funds passage in the current Handbook 4000.1 PDF (see Verification limit above).
+6. **Missing original image (carried over).** `/guides/credit-union-personal-loans/` still uses the loans hub photo.
+7. **Network policy.** hud.gov, consumerfinance.gov, federalreserve.gov, selling-guide.fanniemae.com, ecfr.gov, freddiemac.com and fountainfinances.com cannot be opened from this session. Allow them for direct source checks and a live page check.
