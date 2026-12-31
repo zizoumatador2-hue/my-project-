@@ -2,6 +2,7 @@
 title: "How a Strong Dollar Affects U.S. Stocks"
 description: "How does the dollar affect stocks? A strong dollar shrinks overseas profits for U.S. multinationals, cheapens imports and often signals tighter Fed policy."
 publishDate: 2026-12-17
+modifiedDate: 2026-12-31
 category: market-sectors
 series: sector-impact
 primaryKeyword: "how does the dollar affect stocks"
@@ -140,6 +141,7 @@ This article is educational and is not personalized investment advice.
 ## Related reading
 
 - [How oil prices affect the stock market](/articles/how-oil-prices-affect-the-stock-market/)
+- [How tariffs affect the stock market](/articles/how-tariffs-affect-the-stock-market/)
 - [Which sectors do best when interest rates fall?](/articles/which-sectors-do-best-when-rates-fall/)
 - [How interest rates affect stock valuations](/articles/how-interest-rates-affect-stock-valuations/)
 - [How to read an earnings report](/articles/how-to-read-an-earnings-report/)
