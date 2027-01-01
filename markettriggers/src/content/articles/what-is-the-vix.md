@@ -2,6 +2,7 @@
 title: "What Is the VIX? The Market's Fear Gauge Explained"
 description: "What is the VIX? How Cboe's volatility index is built from S&P 500 options, how to turn a reading into an expected move, and what its spikes do and don't mean."
 publishDate: 2026-11-07
+modifiedDate: 2027-01-01
 category: investor-education
 series: investor-guide
 primaryKeyword: "what is the vix"
@@ -142,6 +143,7 @@ This article is educational and is not personalized investment advice.
 ## Related reading
 
 - [Stock market correction vs. bear market: what's the difference?](/articles/stock-market-correction-vs-bear-market/)
+- [Stock market circuit breakers explained](/articles/stock-market-circuit-breakers-explained/)
 - [FOMC meeting explained: what to watch, hour by hour](/articles/fomc-meeting-day-what-to-watch/)
 - [How interest rates affect stock valuations](/articles/how-interest-rates-affect-stock-valuations/)
 - [How the jobs report moves the stock market](/articles/how-the-jobs-report-moves-the-stock-market/)
