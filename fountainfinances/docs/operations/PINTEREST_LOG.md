@@ -17,3 +17,4 @@ One line per Pin: date | URL | board | pin id
 2026-12-24 | /guides/what-is-a-balance-transfer/ | 254383147641878102 | 254383078952295611
 2026-12-26 | /guides/how-credit-card-interest-works/ | 254383147641878102 | 254383078952392811
 2026-12-30 | /guides/how-credit-scores-work/ | 254383147641878102 | 254383078952593874
+2027-01-02 | /guides/personal-loan-for-down-payment/ | 254383147641878103 | 254383078952731172
